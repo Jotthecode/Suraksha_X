@@ -267,7 +267,7 @@ def on_page(canvas, doc):
         canvas.setFillColor(colors.white)
         canvas.drawString(MARGIN, PAGE_H - 4.8 * mm, "SurakshaX · Technical Report")
         canvas.setFont(BODY, 8)
-        canvas.drawRightString(PAGE_W - MARGIN, PAGE_H - 4.8 * mm, "Version 3.1.0")
+        canvas.drawRightString(PAGE_W - MARGIN, PAGE_H - 4.8 * mm, "Version 3.2.0")
         canvas.setFillColor(MUTED)
         canvas.drawRightString(PAGE_W - MARGIN, 9 * mm, f"Page {doc.page}")
         canvas.drawString(MARGIN, 9 * mm, "github.com/Jotthecode/Suraksha_X")
@@ -308,7 +308,7 @@ def build():
     # ---- cover
     story.append(Spacer(1, 62 * mm))
     meta = [
-        ["Version", "App 3.1.0 · API 3.0.0"],
+        ["Version", "App 3.2.0 · API 3.1.0"],
         ["Date", today],
         ["Repository", "github.com/Jotthecode/Suraksha_X (branch main)"],
         ["Live API", "https://surakshax-api.onrender.com"],
@@ -337,20 +337,20 @@ def build():
         "shows the alert on a password-protected police dashboard. Guardians follow the live location in any "
         "browser without installing anything."))
     story.append(P(
-        "The app also scores how safe an area is (Random Forest model over OpenStreetMap features), compares safe "
+        "The app also scores how safe an area is (a Random Forest trained on real NCRB district data, adjusted for time and lighting), compares safe "
         "and short walking routes on real roads, suggests places as you type, lists nearby police stations, and "
         "can keep protecting in the background through an Android foreground service."))
     story += bullets([
         "<b>Mobile:</b> Expo SDK 57 / React Native 0.86 Android app with a small custom Kotlin module.",
         "<b>Backend:</b> Python 3.12, FastAPI, SQLAlchemy, PostgreSQL on Render (SQLite locally).",
-        "<b>ML:</b> a 10-class voice CNN (ONNX Runtime) and a 3-class crime-risk Random Forest (scikit-learn).",
+        "<b>ML:</b> a 10-class voice CNN (ONNX Runtime) with real Google Speech Commands recordings, and a 3-class district crime-risk Random Forest (scikit-learn) trained on real NCRB data.",
         "<b>Maps &amp; data:</b> OpenStreetMap ecosystem (OSRM, Photon, Nominatim, map tiles) plus a bundled "
         "India-wide grid of street lamps and shops/amenities and 4,370 police stations. No paid map API key.",
     ])
     story.append(Spacer(1, 4))
     story.append(callout(
-        "<b>Honesty notes.</b> Both ML models are trained on synthetic data (text-to-speech voices; heuristic risk "
-        "labels), so real-world accuracy is lower than the test numbers in this report. The voice trigger and "
+        "<b>Honesty notes.</b> The crime model uses real NCRB data; the voice model's distress keywords are still "
+        "text-to-speech, because no public dataset has real recordings of them. Section 8 compares every figure with the paper. The voice trigger and "
         "area-risk score are aids, never a replacement for the SOS button or calling 112."))
 
     # ---- 2 architecture
@@ -416,7 +416,8 @@ def build():
         ["Purpose", "Tools"],
         ["Voice dataset", "edge-tts (Microsoft neural TTS, 43 voices, 11 Indian languages/accents), librosa, soundfile, augmentation (noise, reverb, phone band, AAC)"],
         ["Voice model training", "PyTorch (CNN), exported to ONNX opset 17; MFCC front-end in pure NumPy shared with serving"],
-        ["Risk model", "scikit-learn RandomForestClassifier on a documented synthetic dataset"],
+        ["Risk model", "scikit-learn RandomForestClassifier on NCRB district data 2001–2020 + Census 2011 (Mendeley, CC BY 4.0)"],
+        ["Real speech", "Google Speech Commands v0.02 (CC BY 4.0) for the non-distress class and real noise"],
         ["Map grid", "pyosmium over the Geofabrik India OpenStreetMap extract (scripts/build_area_grid.py)"],
     ], [0.24, 0.76]))
     story.append(P("Infrastructure", "h2"))
@@ -443,7 +444,7 @@ def build():
                                   "countdown becomes a notification with \"I'm safe\"", "Kotlin service, wake lock"],
         ["Auto call", "Rings the first contact right after the SOS text", "TelecomManager.placeCall"],
         ["Live location sharing", "Unguessable link; guardians watch a live Leaflet map; 2-hour sessions", "watchPosition → API → /track"],
-        ["Area safety", "Low / Medium / High risk for the current place and time", "Random Forest + OSM grid"],
+        ["Area safety", "Low / Medium / High risk for the current place and time, with the district's NCRB-based risk", "NCRB Random Forest + OSM grid"],
         ["Safe route", "Compares OSRM road alternatives by distance and risk; Safest / Balanced / Faster / Shortest", "OSRM + risk sampling"],
         ["Place search", "Suggestions as you type, nearest first, anywhere in India", "Photon (OSM)"],
         ["Nearby police", "Nearest stations with distance, call and directions", "Bundled OSM dataset (4,370)"],
@@ -468,7 +469,7 @@ def build():
         ["routers/safety.py", "Public read-only tools: area risk, hotspot grid, safe route, geocode, place suggestions, reverse lookup, nearest police, voice detection, sensor check"],
         ["routers/sos.py", "SOS dispatch, live-tracking updates/stop, public tracking JSON and map page, the user's incident history"],
         ["routers/admin.py", "Police / admin dashboard and incidents JSON (HTTP Basic auth)"],
-        ["services/risk.py", "Random Forest risk model; features from the bundled grid, police distance from the station dataset"],
+        ["services/risk.py", "District risk from the NCRB Random Forest (data/district_risk.json) + time/lighting/police adjustment"],
         ["services/routing.py", "Safe-route planner over OSRM alternatives"],
         ["services/area_grid.py", "Reads data/india_area_grid.npz: lamps within 250 m, shops/amenities within 400 m"],
         ["services/geo.py", "OSRM, Photon, Nominatim, Overpass clients with caching, time limits and fallbacks"],
@@ -489,8 +490,9 @@ def build():
     story.append(P("Area risk and safe routes", "h2"))
     story.append(P(
         "For a point, the server reads street lamps and shops/amenities around it from the bundled grid, the "
-        "distance to the nearest police station, and the current time and weekday, then asks the Random Forest "
-        "for Low/Medium/High probabilities. The risk score is 0.18·P(low) + 0.50·P(medium) + 0.85·P(high). For a "
+        "distance to the nearest police station, and the current time and weekday, and looks up the nearest "
+        "district's Low/Medium/High probabilities from the NCRB Random Forest. The risk score is 0.18·P(low) + 0.50·P(medium) "
+        "+ 0.85·P(high), plus a documented adjustment for night, darkness, isolation and police distance. For a "
         "route, OSRM supplies real road alternatives (walking first, driving fallback) plus two detours through "
         "points left and right of the direct line; each is sampled every ~150 m and scored:"))
     story.append(P("<font name='%s'>weight = α · (length / longest length) + (1 − α) · mean risk</font>"
@@ -611,6 +613,30 @@ def build():
     # ---- 8 ML
     story.append(PageBreak())
     story.append(P("8. Machine-learning models", "h1"))
+    story.append(P(
+        "Both models were retrained on real, citable public data. The research paper (IJRASET Vol 14 Issue V, "
+        "DOI 10.22214/ijraset.2026.83317) used geotagged police/NCRB incident records and an unnamed voice corpus "
+        "that were never published, so its exact data cannot be reused. The table compares our results with the "
+        "paper's reported figures on the closest equivalent measure."))
+    story.append(table([
+        ["Measure", "Paper (reported)", "SurakshaX (this report)", "Test data"],
+        ["Crime-risk RF: weighted F1", "0.92", "0.765", "Real NCRB 2019–2020, years never seen in training"],
+        ["Crime-risk RF: macro AUC-ROC", "0.96", "0.902", "Same"],
+        ["Crime-risk RF: accuracy", "91.4%", "77.0%", "Same"],
+        ["Voice detection: quiet (>30 dB)", "97.2%", "74.5%", "Unseen clips + real speakers, unseen real noise"],
+        ["Voice detection: street (10–20 dB)", "92.8%", "70.8%", "Same"],
+        ["Voice detection: extreme (<5 dB)", "79.6%", "60.0%", "Same"],
+        ["Voice: false-trigger rate", "1.3%", "2.4% (0.4–1.6% on real speech)", "Same"],
+        ["Voice: latency per window", "38 ms (on device)", "2.3 ms (server CPU)", "ONNX Runtime, 1 thread"],
+    ], [0.3, 0.16, 0.22, 0.32], bold_first=True))
+    story.append(Spacer(1, 4))
+    story.append(callout(
+        "<b>Why our numbers are lower.</b> They are measured strictly: the crime model forecasts future years it has "
+        "never seen (a simple 'same as last year' rule scores 77.2%, so the forest adds little), and the voice model "
+        "is tested on unseen speakers and unseen real noise. The paper does not publish its data, split or test "
+        "protocol, so its figures cannot be reproduced. No public dataset contains real recordings of Indian "
+        "distress words, which limits voice recall."))
+
     story.append(P("8.1 Voice-distress keyword CNN", "h2"))
     story.append(P(
         "Recognises distress words in 1-second audio windows on the server (/voice_sos). Used by the app when the "
@@ -618,76 +644,101 @@ def build():
     story.append(table([
         ["Item", "Detail"],
         ["Task", "10 classes: help, save_me, emergency, bachao, madad_karo, madat_kara, vachva, kapaathu, sahajjo_koro, background"],
-        ["Languages", "English, Hindi, Marathi, Tamil, Bengali (keywords); 43 voices across 11 Indian languages/accents"],
-        ["Data", "8,039 synthetic 1 s clips at 16 kHz (Microsoft neural TTS via edge-tts) + augmentation: noise, babble, "
-                 "reverb, phone band, AAC, speed/pitch. Background class 1,923 clips"],
-        ["Splits", "train 5,623 · val 935 · test_seen 929 · test_heldout 552 (3 speakers never seen in training)"],
+        ["Keyword data", "8,039 synthetic 1 s clips (Microsoft neural TTS, 43 voices, 11 Indian languages/accents) + augmentation. "
+                         "No public dataset has real recordings of these words"],
+        ["Real data (new)", "Google Speech Commands v0.02 (Warden 2018, CC BY 4.0): 4,200 real recordings from 477 speakers "
+                            "as the non-distress class, plus 2 real background-noise recordings for training"],
+        ["Splits", "Synthetic: train 5,623 · val 935 · test_seen 929 · test_heldout 552 (3 unseen TTS voices). "
+                   "Real: 20% of speakers held out entirely (95 speakers, 1,706 test windows)"],
         ["Features", "40 MFCC × 101 frames (25 ms Hamming, 10 ms hop), per-clip normalisation, pure NumPy"],
         ["Architecture", "2 × [Conv2D + BatchNorm + ReLU + MaxPool] → FC(128) → FC(10), dropout 0.2/0.3; 839,626 parameters"],
         ["Training", "PyTorch, AdamW (wd 1e-3), warm-up + cosine LR, SpecAugment, class-weighted loss, early stopping; "
-                     "51 epochs (best 36), 40 min on CPU"],
-        ["Deployment", "ONNX opset 17 (3.36 MB) on ONNX Runtime; matches PyTorch to 5.7e-6"],
-        ["Decision rule", "SOS if max non-background probability ≥ 0.85; the app also requires P ≥ 0.95 once or two windows in a row"],
-        ["Latency", "8.06 ms per 1 s window on CPU (2.44 ms model + 5.62 ms MFCC); 56 ms for a 3 s clip"],
+                     "28 epochs (best 20), 24 min on CPU"],
+        ["Deployment", "ONNX opset 17 (3.36 MB) on ONNX Runtime; matches PyTorch to 4.8e-6"],
+        ["Decision rule", "Distress if max non-background probability ≥ 0.85 (the paper's threshold)"],
+        ["Latency", "2.28 ms per 1 s window on CPU (1.01 ms model + 1.27 ms MFCC); 16.7 ms for a 3 s clip"],
     ], [0.18, 0.82], bold_first=True))
     story.append(Spacer(1, 6))
+    story.append(KeepTogether([
+        P("Detection accuracy by noise level (paper's Table 3 method)", "h2"),
+        table([
+            ["Noise condition", "SNR (dB)", "Old model", "New model", "Distress recall", "False triggers", "Paper"],
+            ["Quiet environment", "> 30", "73.3%", "74.5%", "51.0%", "2.9%", "97.2%"],
+            ["Office background", "20–30", "73.1%", "74.0%", "49.3%", "2.3%", "94.1%"],
+            ["Street / traffic", "10–20", "70.8%", "70.8%", "43.2%", "2.6%", "92.8%"],
+            ["Crowd / market", "5–10", "65.2%", "65.3%", "31.3%", "2.1%", "87.3%"],
+            ["Extreme", "< 5", "59.9%", "60.0%", "20.5%", "1.9%", "79.6%"],
+            ["Overall", "", "68.5%", "68.9%", "", "2.4% (old 6.1%)", ""],
+        ], [0.22, 0.1, 0.12, 0.12, 0.15, 0.17, 0.12]),
+        P("2,334 held-out clips (1,144 distress, 1,190 non-distress incl. 853 real recordings of 95 unseen speakers), "
+          "mixed with real noise not used in training (running tap, cat) and white/pink noise at a random SNR in each band. "
+          "Recall and false triggers are for the new model.", "small"),
+    ]))
+    story.append(Spacer(1, 6))
     story.append(table([
-        ["Split", "n", "Accuracy", "Macro F1", "Distress precision", "Distress recall", "False-alarm rate"],
-        ["val", "935", "0.735", "0.754", "0.973", "0.509", "4.4%"],
-        ["test_seen", "929", "0.744", "0.752", "0.982", "0.469", "2.8%"],
-        ["test_heldout (new speakers)", "552", "0.754", "0.770", "0.980", "0.553", "4.2%"],
-        ["test_all", "1,481", "0.748", "0.759", "0.981", "0.501", "3.3%"],
-    ], [0.27, 0.08, 0.12, 0.12, 0.15, 0.14, 0.12]))
-    story.append(P("Distress metrics at the 0.85 threshold. The model is tuned to avoid false alarms (98% precision) at the cost of "
-                   "missing about half of single windows, which is why the phone's speech-to-text is the primary engine.", "small"))
-    story.append(Spacer(1, 4))
-    story.append(callout(
-        "<b>Caveat:</b> trained and tested on synthetic speech. Real panicked speech, children's voices and real phone "
-        "microphones will score lower. Adding real recordings to backend/ml/data/voice_real/ and retraining is the "
-        "single most useful improvement (see backend/ml/README.md)."))
+        ["Split", "n", "Accuracy (10-way)", "Macro F1", "Distress precision", "Distress recall", "False-alarm rate"],
+        ["test_seen", "929", "0.657", "0.678", "0.948", "0.490", "8.8%"],
+        ["test_heldout (new TTS voices)", "552", "0.714", "0.732", "0.951", "0.542", "10.0%"],
+        ["test_all (synthetic)", "1,481", "0.678", "0.699", "0.950", "0.510", "9.2%"],
+        ["test_real (95 unseen real speakers)", "1,706", "0.920", "–", "–", "–", "0.9%"],
+    ], [0.29, 0.08, 0.13, 0.1, 0.14, 0.13, 0.13]))
+    story.append(P("10-way accuracy also requires naming the right keyword, so it is lower than detection accuracy. Adding "
+                   "real speech lowered 10-way accuracy on synthetic clips (old model 0.748) but cut false triggers on real "
+                   "people's speech from about 6% to under 1%.", "small"))
     story.append(KeepTogether([
         P("Per-class F1 (test_all)", "h2"),
         bar_chart([
-            ("sahajjo_koro", 0.916), ("emergency", 0.834), ("vachva", 0.812), ("save_me", 0.798), ("kapaathu", 0.742),
-            ("help", 0.729), ("madad_karo", 0.715), ("bachao", 0.688), ("background", 0.680), ("madat_kara", 0.677),
+            ("sahajjo_koro", 0.829), ("emergency", 0.814), ("vachva", 0.803), ("save_me", 0.731), ("kapaathu", 0.709),
+            ("help", 0.708), ("madat_kara", 0.656), ("madad_karo", 0.654), ("bachao", 0.620), ("background*", 0.463),
         ], bar_h=9),
+        P("* synthetic background clips; on real held-out speech the model stays silent 99.1% of the time.", "small"),
     ]))
 
     story.append(Spacer(1, 8))
-    story.append(P("8.2 Area crime-risk Random Forest", "h2"))
+    story.append(P("8.2 District crime-risk Random Forest (real NCRB data)", "h2"))
     story.append(table([
         ["Item", "Detail"],
-        ["Task", "Classify a place at a time as Low / Medium / High risk; also gives a 0–1 risk score"],
-        ["Features (5)", "time_of_day_bin (6 four-hour bins) · day_of_week · street_lighting (0–1) · activity_density (0–1) · "
-                          "police_distance_km (0–15)"],
-        ["Feature source at runtime", "Lighting = lamps within 250 m / 8 (or 0.85 × activity on busy streets); activity = "
-                                      "shops+amenities within 400 m / 40; both from the bundled OSM grid. Police distance from 4,370 stations"],
-        ["Training data", "20,000 synthetic samples labelled by a documented heuristic (night, darkness, isolation, distance "
-                          "from police raise risk); not real crime records"],
+        ["Data", "NCRB district-wise crimes against women 2001–2012, 2015, 2019, 2020 + Census 2011 district factors. "
+                 "Patel, Mendeley Data, DOI 10.17632/whrdh8c5zb.1 (CC BY 4.0), SHA-256 verified"],
+        ["Cleaning", "Railway, CID, crime-branch, cyber and total rows removed; city + rural police units merged into their "
+                     "census district (e.g. Pune Commr. + Pune Rural); renamed cities mapped (Bengaluru → Bangalore). "
+                     "896 NCRB series → 496 census districts"],
+        ["Target", "Next reported year's crimes against women per 100,000 women: Low (< 20.9) / Medium / High (≥ 39.3), "
+                   "cut-offs = terciles of the training years"],
+        ["Features", "Previous two reported rates, historical mean, trend, gap in years, and the crime mix (share of rape, "
+                     "kidnapping, dowry deaths, assault, cruelty). Census factors were tried but not selected"],
+        ["Model selection", "Three Random Forest variants trained on 2002–2012, compared on validation year 2015 "
+                            "(weighted F1 0.705 / 0.703 / 0.711); the best was tested once"],
         ["Model", "scikit-learn RandomForestClassifier: 100 trees, max depth 12, min samples split 4, balanced class weights"],
-        ["Evaluation", "Stratified 80/20 split (16,000 / 4,000); deployed model refit on all 20,000"],
-    ], [0.22, 0.78], bold_first=True))
+        ["Evaluation", "Train target years 2002–2015 (5,871 rows), test 2019 and 2020 (984 rows, never seen)"],
+        ["In the app", "Each point uses its nearest district's forecast (479 districts geocoded), plus a documented "
+                       "time-of-day / lighting / activity / police-distance adjustment (a rule, not a trained model)"],
+    ], [0.18, 0.82], bold_first=True))
     story.append(Spacer(1, 6))
     story.append(table([
         ["Metric", "Value", "Class", "Precision", "Recall", "F1", "Support"],
-        ["Accuracy", "0.875", "Low Risk", "0.907", "0.893", "0.900", "1,918"],
-        ["Weighted F1", "0.875", "Medium Risk", "0.794", "0.813", "0.803", "1,256"],
-        ["Macro F1", "0.877", "High Risk", "0.929", "0.929", "0.929", "826"],
-        ["Macro AUC-ROC (OvR)", "0.970", "", "", "", "", ""],
+        ["Accuracy", "0.770", "Low Risk", "0.819", "0.592", "0.687", "206"],
+        ["Weighted F1", "0.765", "Medium Risk", "0.596", "0.591", "0.594", "252"],
+        ["Macro F1", "0.719", "High Risk", "0.832", "0.926", "0.877", "526"],
+        ["Macro AUC-ROC (OvR)", "0.902", "Baseline*", "", "", "0.770", "984"],
     ], [0.22, 0.1, 0.16, 0.13, 0.13, 0.12, 0.14]))
+    story.append(P("* Baseline: predict the same class as the district's last reported year (accuracy 0.772). "
+                   "Accuracy by year: 2019 0.722, 2020 0.819.", "small"))
     story.append(Spacer(1, 6))
     cm_row = Table([[
-        confusion_matrix(["Low", "Medium", "High"], [[1712, 206, 0], [176, 1021, 59], [0, 59, 767]], cell=34, label_w=50),
-        bar_chart([("time of day", 0.666), ("street lighting", 0.119), ("activity", 0.102), ("police distance", 0.095),
-                   ("day of week", 0.018)], max_value=0.7, width=CONTENT_W * 0.55, color=BLUE, label_w=90),
+        confusion_matrix(["Low", "Medium", "High"], [[122, 68, 16], [21, 149, 82], [6, 33, 487]], cell=34, label_w=50),
+        bar_chart([("rate prev. year", 0.352), ("rate 2 yrs back", 0.213), ("historical mean", 0.185), ("trend", 0.051),
+                   ("crime mix (5)", 0.185), ("years gap", 0.014)], max_value=0.4, width=CONTENT_W * 0.55, color=BLUE,
+                  label_w=90),
     ]], colWidths=[CONTENT_W * 0.42, CONTENT_W * 0.58])
     cm_row.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP")]))
     story.append(cm_row)
-    story.append(P("Left: confusion matrix on the 4,000 test samples (rows true, columns predicted). Right: feature importances.", "center"))
+    story.append(P("Left: confusion matrix on the 984 test district-years (rows true, columns predicted). "
+                   "Right: feature importances.", "center"))
     story.append(callout(
-        "<b>Caveat:</b> the metrics show how well the forest learns the synthetic risk rule, not real-world crime. "
-        "Replacing generate_training_data() with geocoded incident data (e.g. NCRB / FIR records) is needed before "
-        "the score can be called evidence-based."))
+        "<b>Caveat:</b> NCRB publishes yearly district totals, not individual incidents with a place and time, so the "
+        "model rates districts, not streets or hours. Rates rose after 2015, so most large cities forecast as High. "
+        "Mumbai's rate is overstated because NCRB's Mumbai unit spans both census Mumbai districts."))
 
     story.append(P("8.3 Bundled OpenStreetMap feature grid", "h2"))
     story.append(table([
@@ -790,8 +841,8 @@ def build():
     story.append(P("13. Limitations and next steps", "h1"))
     story.append(table([
         ["Area", "Current state", "Next step"],
-        ["Voice CNN", "Synthetic training data; ~50% single-window recall", "Collect real recordings (with consent) and retrain"],
-        ["Risk model", "Synthetic labels", "Train on geocoded incident data"],
+        ["Voice CNN", "Keywords still TTS; ~50% single-window recall; real speech only as negatives", "Collect real keyword recordings (with consent) and retrain"],
+        ["Risk model", "Real NCRB data, but district-year level; no better than last year's class", "Request incident-level FIR data from state police / NCRB"],
         ["Background", "Works via foreground service; some brands (Xiaomi, Oppo, Vivo, Samsung) kill background apps",
          "Ask users to set Battery to Unrestricted; test per brand"],
         ["Speech in background", "Depends on the phone's speech service allowing background use", "Test on target phones; on-device model"],

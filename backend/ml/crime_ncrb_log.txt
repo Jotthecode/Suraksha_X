@@ -1,0 +1,14 @@
+NCRB district series: 896, matched to Census 2011: 496 census districts
+validation weighted F1 (2015): {'rf_default': 0.7047, 'rf_large': 0.7032, 'rf_history_only': 0.7112} -> chosen: rf_history_only
+{
+ "accuracy": 0.7703252032520326,
+ "weighted_f1": 0.7645529183574707,
+ "macro_f1": 0.7192123701456055,
+ "macro_auc_ovr": 0.9020845882115701
+}
+baseline (last year's class): {'accuracy': 0.7723577235772358, 'weighted_f1': 0.7696098988758427}
+  geocoded 500/491
+  geocoded 525/491
+  geocoded 550/491
+  geocoded 575/491
+wrote C:\Users\jotaj\Downloads\SurakshaX-master\SurakshaX-master\backend\models\crime_ncrb_rf.joblib and C:\Users\jotaj\Downloads\SurakshaX-master\SurakshaX-master\server\data\district_risk.json (491 districts, 479 located)

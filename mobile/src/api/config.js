@@ -11,7 +11,13 @@ export const CLOUD_HOST = (process.env.EXPO_PUBLIC_API_URL || 'https://surakshax
 // Release builds (the APK) talk to the cloud backend by default; dev builds use the local server.
 // The production web build is served by the backend itself (/app), so it talks to its own origin.
 const WEB_ORIGIN = Platform.OS === 'web' && typeof window !== 'undefined' ? window.location.origin : null;
-export const DEFAULT_HOST = __DEV__ ? DEFAULT_DEV_HOST : WEB_ORIGIN || CLOUD_HOST;
+// An explicitly configured EXPO_PUBLIC_API_URL (e.g. in mobile/.env.local) wins in dev builds too,
+// so the dev app can run against the live server.
+export const DEFAULT_HOST = __DEV__
+  ? process.env.EXPO_PUBLIC_API_URL
+    ? CLOUD_HOST
+    : DEFAULT_DEV_HOST
+  : WEB_ORIGIN || CLOUD_HOST;
 
 // Render free instances sleep when idle and take ~30-50 s to wake up.
 const REQUEST_TIMEOUT_MS = 45000;

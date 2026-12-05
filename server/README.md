@@ -79,8 +79,9 @@ server/
     pages.py       live-tracking page, admin dashboard
     routers/       auth, safety, sos, admin
     services/      geo (OpenStreetMap), risk model, routing, voice model, Twilio
-  models/          voice_cnn.onnx, crime_rf_model.joblib
-  data/            india_police_stations.json, india_area_grid.npz (lamps + shops per ~100 m cell)
+  models/          voice_cnn.onnx (voice CNN)
+  data/            district_risk.json (NCRB district risk forecast), india_police_stations.json,
+                   india_area_grid.npz (lamps + shops per ~100 m cell)
   scripts/         build_area_grid.py (rebuilds the grid from an OpenStreetMap extract)
   tests/
 ```

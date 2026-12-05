@@ -118,6 +118,15 @@ def load_synthetic():
     return rows, X, y
 
 
+def speaker_group(path):
+    """Split unit for real clips. Google Speech Commands files are named
+    sc_<word>_<speakerhash>_nohash_<n>.wav: group by speaker so no voice is in both train and test."""
+    name = os.path.basename(path)
+    if name.startswith("sc_") and "_nohash_" in name:
+        return "speaker:" + name.split("_nohash_")[0].split("_")[-1]
+    return path
+
+
 def load_real(n_aug, rng):
     """Real recordings: every file -> clean window + n_aug augmented windows."""
     out_X, out_y, out_group = [], [], []
@@ -146,7 +155,7 @@ def load_real(n_aug, rng):
         for w in windows:
             out_X.append(mfcc(w)[None])
             out_y.append(CLASSES.index(c))
-            out_group.append(path)
+            out_group.append(speaker_group(path))
     if out_X:
         print(f"loaded {len(files)} real recordings -> {len(out_X)} windows")
     return (np.stack(out_X).astype(np.float32) if out_X else np.zeros((0, 1, N_MFCC, N_FRAMES), np.float32),
@@ -269,6 +278,13 @@ def main():
             test_files = rng.choice(files, size=max(1, len(files) // 5), replace=False)
             real_train_mask = ~np.isin(np.array(gr), test_files)
         real_test = (Xr[~real_train_mask], yr[~real_train_mask])
+
+    # Exact test membership, for the noise-level evaluation (eval_detection.py)
+    os.makedirs(REPORT_DIR, exist_ok=True)
+    test_groups = sorted(set(np.array(gr)[~real_train_mask])) if len(yr) else []
+    with open(os.path.join(REPORT_DIR, "voice_test_split.json"), "w", encoding="utf-8") as f:
+        json.dump({"synthetic_test": [r["path"] for r, s in zip(rows, split) if s in ("test_seen", "test_heldout")],
+                   "real_test_groups": test_groups}, f)
 
     tr = split == "train"
     X_train = np.concatenate([X[tr], Xr[real_train_mask]])
@@ -419,6 +435,7 @@ def main():
             "heldout_voices": HELDOUT_VOICES,
             "split_sizes": {s: int((split == s).sum()) for s in ["train", "val", "test_seen", "test_heldout"]},
             "real_recordings": len(set(gr)), "real_train_windows": int(real_train_mask.sum()),
+            "real_test_windows": int((~real_train_mask).sum()),
             "real_sample_weight": args.real_weight,
         },
         "model": {"architecture": ARCH, "parameters": int(n_params), "onnx_bytes": int(onnx_size),
@@ -446,11 +463,12 @@ def write_report(m):
     d = m["dataset"]
     L.append("# SurakshaX Voice-Distress CNN - Evaluation Report\n")
     L.append(f"Generated: {m['generated_at']}  |  device: {m['device']}\n")
-    L.append("> **Honesty note:** this model is trained on *synthetic* speech (Microsoft neural TTS voices via "
-             "edge-tts) with heavy acoustic augmentation, plus any real clips placed in `ml/data/voice_real/` "
-             f"(currently {d['real_recordings']}). Numbers below are measured on synthetic held-out data; accuracy "
-             "on real phone recordings of real people (especially screaming/panicked speech) will be lower until "
-             "real recordings are added.\n")
+    L.append("> **Data note:** distress keywords are *synthetic* speech (Microsoft neural TTS voices via edge-tts) "
+             "with heavy acoustic augmentation, because no public dataset has real recordings of these words. "
+             f"The non-distress class also includes {d['real_recordings']} real speakers' recordings from Google "
+             "Speech Commands v0.02 (CC BY 4.0) and real background-noise recordings; `test_real` holds out 20% of "
+             "those speakers entirely. Accuracy on real people shouting the keywords is not measured and will be "
+             "lower than the synthetic keyword numbers.\n")
     L.append("## Dataset\n")
     L.append("| class | clips |\n|---|---|")
     for c, n in d["clips_per_class"].items():

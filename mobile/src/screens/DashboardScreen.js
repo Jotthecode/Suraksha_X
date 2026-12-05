@@ -71,6 +71,11 @@ export const DashboardScreen = ({ navigation }) => {
             <Text style={styles.caption}>Area safety</Text>
             <Chip label={`${riskLabel}${riskPct}`} tone={riskTone(riskLabel)} />
           </View>
+          {riskData?.district ? (
+            <Text style={[styles.caption, styles.districtLine]} numberOfLines={1}>
+              District: {riskData.district.name} · {riskData.district.category} (NCRB data)
+            </Text>
+          ) : null}
         </View>
         <Pressable
           onPress={detectDeviceLocation}
@@ -240,6 +245,9 @@ const styles = StyleSheet.create({
   caption: {
     fontSize: fontSize.caption,
     color: colors.textSecondary,
+  },
+  districtLine: {
+    marginTop: spacing.xs,
   },
   refreshBtn: {
     width: 48,

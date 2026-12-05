@@ -1,0 +1,6884 @@
+{
+"source": "NCRB district-wise crimes against women + Census 2011 (Mendeley DOI 10.17632/whrdh8c5zb.1, CC BY 4.0)",
+"forecast_year": 2021,
+"cutoffs": [
+20.86,
+39.31
+],
+"districts": [
+{
+"state": "A & N ISLANDS",
+"district": "Nicobar",
+"lat": 12.3649593,
+"lon": 92.9242261,
+"probs": [
+0.9988,
+0.0012,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 1.39,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Adilabad",
+"lat": 19.5457038,
+"lon": 78.6086759,
+"probs": [
+0.7051,
+0.2003,
+0.0946
+],
+"category": "Low Risk",
+"rate_last": 12.29,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Anantapur",
+"lat": 15.161059,
+"lon": 77.3913642,
+"probs": [
+0.0101,
+0.2324,
+0.7575
+],
+"category": "High Risk",
+"rate_last": 56.77,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Chittoor",
+"lat": 13.325036,
+"lon": 79.6480611,
+"probs": [
+0.0131,
+0.897,
+0.0899
+],
+"category": "Medium Risk",
+"rate_last": 32.05,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Cuddapah",
+"lat": 14.4956602,
+"lon": 78.8349278,
+"probs": [
+0.0032,
+0.1424,
+0.8544
+],
+"category": "High Risk",
+"rate_last": 46.9,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Guntur",
+"lat": 16.2853547,
+"lon": 80.5686143,
+"probs": [
+0.0007,
+0.0092,
+0.9901
+],
+"category": "High Risk",
+"rate_last": 93.96,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Hyderabad",
+"lat": 17.388786,
+"lon": 78.4610647,
+"probs": [
+0.0006,
+0.0085,
+0.9909
+],
+"category": "High Risk",
+"rate_last": 110.57,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Karimnagar",
+"lat": 18.4075996,
+"lon": 79.2182933,
+"probs": [
+0.0383,
+0.8626,
+0.0991
+],
+"category": "Medium Risk",
+"rate_last": 28.33,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Khammam",
+"lat": 17.1729189,
+"lon": 80.4057537,
+"probs": [
+0.0035,
+0.1552,
+0.8413
+],
+"category": "High Risk",
+"rate_last": 44.29,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Krishna",
+"lat": 16.2135466,
+"lon": 81.0277844,
+"probs": [
+0.0014,
+0.0466,
+0.9519
+],
+"category": "High Risk",
+"rate_last": 67.33,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Kurnool",
+"lat": 15.5478804,
+"lon": 77.554259,
+"probs": [
+0.0009,
+0.0376,
+0.9614
+],
+"category": "High Risk",
+"rate_last": 68.66,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Mahabubnagar",
+"lat": 16.6965686,
+"lon": 77.9591146,
+"probs": [
+0.7727,
+0.2043,
+0.023
+],
+"category": "Low Risk",
+"rate_last": 14.84,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Medak",
+"lat": 17.9375095,
+"lon": 78.211745,
+"probs": [
+0.5836,
+0.3891,
+0.0273
+],
+"category": "Low Risk",
+"rate_last": 17.99,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Nalgonda",
+"lat": 16.8579636,
+"lon": 79.2174935,
+"probs": [
+0.0281,
+0.5048,
+0.4671
+],
+"category": "Medium Risk",
+"rate_last": 34.96,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Nellore",
+"lat": 14.557001,
+"lon": 79.7234781,
+"probs": [
+0.0055,
+0.0088,
+0.9857
+],
+"category": "High Risk",
+"rate_last": 62.86,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Nizamabad",
+"lat": 18.7248422,
+"lon": 78.1921833,
+"probs": [
+0.0416,
+0.4172,
+0.5412
+],
+"category": "High Risk",
+"rate_last": 36.86,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Prakasham",
+"lat": 17.0070088,
+"lon": 81.7879635,
+"probs": [
+0.0014,
+0.0227,
+0.9759
+],
+"category": "High Risk",
+"rate_last": 81.02,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Srikakulam",
+"lat": 18.622438,
+"lon": 84.1443764,
+"probs": [
+0.0171,
+0.7979,
+0.185
+],
+"category": "Medium Risk",
+"rate_last": 34.52,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Visakhapatnam",
+"lat": 17.8053222,
+"lon": 83.2827677,
+"probs": [
+0.002,
+0.106,
+0.892
+],
+"category": "High Risk",
+"rate_last": 50.84,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "Vizianagaram",
+"lat": 18.2760018,
+"lon": 83.4662692,
+"probs": [
+0.0126,
+0.022,
+0.9654
+],
+"category": "High Risk",
+"rate_last": 52.23,
+"year_last": 2020
+},
+{
+"state": "TELANGANA",
+"district": "Warangal",
+"lat": 17.8675814,
+"lon": 79.801947,
+"probs": [
+0.0032,
+0.1022,
+0.8946
+],
+"category": "High Risk",
+"rate_last": 45.53,
+"year_last": 2020
+},
+{
+"state": "ANDHRA PRADESH",
+"district": "East Godavari",
+"lat": 16.6443029,
+"lon": 81.5885247,
+"probs": [
+0.0069,
+0.0168,
+0.9763
+],
+"category": "High Risk",
+"rate_last": 128.49,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Changlang",
+"lat": 27.2698797,
+"lon": 96.0602442,
+"probs": [
+0.1498,
+0.7683,
+0.082
+],
+"category": "Medium Risk",
+"rate_last": 25.17,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Dibang Valley",
+"lat": 28.8291115,
+"lon": 95.9553817,
+"probs": [
+0.4023,
+0.3297,
+0.2679
+],
+"category": "Low Risk",
+"rate_last": 30.44,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Kameng East",
+"lat": 27.3,
+"lon": 93.05,
+"probs": [
+0.4087,
+0.5125,
+0.0788
+],
+"category": "Medium Risk",
+"rate_last": 14.1,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Siang East",
+"lat": 28.0580363,
+"lon": 95.3322182,
+"probs": [
+0.0011,
+0.0099,
+0.989
+],
+"category": "High Risk",
+"rate_last": 75.95,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Lohit",
+"lat": 28.0350162,
+"lon": 96.1713515,
+"probs": [
+0.2895,
+0.6595,
+0.051
+],
+"category": "Medium Risk",
+"rate_last": 21.14,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Subansiri Lower",
+"lat": 27.5384467,
+"lon": 93.81462,
+"probs": [
+0.7878,
+0.2122,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 4.11,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Papum Pare",
+"lat": 27.2863667,
+"lon": 93.6187716,
+"probs": [
+0.0003,
+0.0037,
+0.996
+],
+"category": "High Risk",
+"rate_last": 167.76,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Tawang",
+"lat": 27.6693045,
+"lon": 91.9869196,
+"probs": [
+0.6771,
+0.2796,
+0.0433
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Tirap",
+"lat": 27.030169,
+"lon": 95.4979175,
+"probs": [
+0.8837,
+0.1132,
+0.003
+],
+"category": "Low Risk",
+"rate_last": 10.46,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Siang Upper",
+"lat": 29.1113601,
+"lon": 95.3809335,
+"probs": [
+0.6615,
+0.1856,
+0.1529
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Subansiri Upper",
+"lat": 28.3,
+"lon": 94.0,
+"probs": [
+0.0236,
+0.2176,
+0.7588
+],
+"category": "High Risk",
+"rate_last": 51.65,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Kameng West",
+"lat": 27.2625165,
+"lon": 92.4228984,
+"probs": [
+0.2578,
+0.6503,
+0.0919
+],
+"category": "Medium Risk",
+"rate_last": 28.07,
+"year_last": 2020
+},
+{
+"state": "ARUNACHAL PRADESH",
+"district": "Siang West",
+"lat": 28.1678574,
+"lon": 94.7988265,
+"probs": [
+0.064,
+0.4197,
+0.5163
+],
+"category": "High Risk",
+"rate_last": 30.26,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Barpeta",
+"lat": 26.345941,
+"lon": 91.039708,
+"probs": [
+0.0002,
+0.0016,
+0.9982
+],
+"category": "High Risk",
+"rate_last": 263.45,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Bongaigaon",
+"lat": 26.348883,
+"lon": 90.6291434,
+"probs": [
+0.0007,
+0.0069,
+0.9924
+],
+"category": "High Risk",
+"rate_last": 154.69,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Cachar",
+"lat": 24.75864,
+"lon": 92.8816648,
+"probs": [
+0.0006,
+0.0076,
+0.9918
+],
+"category": "High Risk",
+"rate_last": 136.78,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Darrang",
+"lat": 26.4373481,
+"lon": 92.0047145,
+"probs": [
+0.0006,
+0.0085,
+0.9909
+],
+"category": "High Risk",
+"rate_last": 139.5,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Dhemaji",
+"lat": 27.5945778,
+"lon": 94.7254792,
+"probs": [
+0.003,
+0.0031,
+0.9939
+],
+"category": "High Risk",
+"rate_last": 135.59,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Dhubri",
+"lat": 26.132275,
+"lon": 90.1249962,
+"probs": [
+0.0006,
+0.0117,
+0.9877
+],
+"category": "High Risk",
+"rate_last": 270.5,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Dibrugarh",
+"lat": 27.400599,
+"lon": 94.9950865,
+"probs": [
+0.0032,
+0.0487,
+0.9482
+],
+"category": "High Risk",
+"rate_last": 121.96,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Goalpara",
+"lat": 26.0491877,
+"lon": 90.6001859,
+"probs": [
+0.0043,
+0.0084,
+0.9873
+],
+"category": "High Risk",
+"rate_last": 141.37,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Golaghat",
+"lat": 26.3689557,
+"lon": 94.0086553,
+"probs": [
+0.0047,
+0.0152,
+0.9801
+],
+"category": "High Risk",
+"rate_last": 135.53,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Hailakandi",
+"lat": 24.5076094,
+"lon": 92.6267589,
+"probs": [
+0.0042,
+0.0066,
+0.9892
+],
+"category": "High Risk",
+"rate_last": 226.41,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Jorhat",
+"lat": 26.6500766,
+"lon": 94.2700644,
+"probs": [
+0.0002,
+0.0085,
+0.9913
+],
+"category": "High Risk",
+"rate_last": 223.35,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Kamrup",
+"lat": 26.1468861,
+"lon": 91.2227397,
+"probs": [
+0.0008,
+0.0393,
+0.9599
+],
+"category": "High Risk",
+"rate_last": 117.2,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Karbi Anglong",
+"lat": 26.0712781,
+"lon": 93.4552969,
+"probs": [
+0.0452,
+0.4614,
+0.4934
+],
+"category": "High Risk",
+"rate_last": 52.17,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Karimganj",
+"lat": 24.5828196,
+"lon": 92.3725487,
+"probs": [
+0.0008,
+0.0161,
+0.9831
+],
+"category": "High Risk",
+"rate_last": 98.51,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Kokrajhar",
+"lat": 26.4912104,
+"lon": 90.1215209,
+"probs": [
+0.0009,
+0.0216,
+0.9775
+],
+"category": "High Risk",
+"rate_last": 80.08,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Lakhimpur",
+"lat": 27.1763356,
+"lon": 94.1992932,
+"probs": [
+0.0007,
+0.0169,
+0.9824
+],
+"category": "High Risk",
+"rate_last": 166.85,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Morigaon",
+"lat": 26.2535238,
+"lon": 92.3499401,
+"probs": [
+0.0002,
+0.0115,
+0.9884
+],
+"category": "High Risk",
+"rate_last": 311.4,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Nagaon",
+"lat": 26.3313646,
+"lon": 92.7524763,
+"probs": [
+0.0043,
+0.0084,
+0.9873
+],
+"category": "High Risk",
+"rate_last": 130.91,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Nalbari",
+"lat": 26.3533632,
+"lon": 91.3983662,
+"probs": [
+0.0006,
+0.0061,
+0.9932
+],
+"category": "High Risk",
+"rate_last": 96.33,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Sibsagar",
+"lat": 26.9834936,
+"lon": 94.6394226,
+"probs": [
+0.021,
+0.0727,
+0.9063
+],
+"category": "High Risk",
+"rate_last": 134.12,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Sonitpur",
+"lat": 26.7677707,
+"lon": 92.7014089,
+"probs": [
+0.036,
+0.0994,
+0.8646
+],
+"category": "High Risk",
+"rate_last": 68.89,
+"year_last": 2020
+},
+{
+"state": "ASSAM",
+"district": "Tinsukia",
+"lat": 27.5971709,
+"lon": 95.5668529,
+"probs": [
+0.0009,
+0.0216,
+0.9775
+],
+"category": "High Risk",
+"rate_last": 98.19,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Araria",
+"lat": 26.2651013,
+"lon": 87.3699437,
+"probs": [
+0.3481,
+0.6045,
+0.0474
+],
+"category": "Medium Risk",
+"rate_last": 26.69,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Aurangabad",
+"lat": 24.8033201,
+"lon": 84.4110198,
+"probs": [
+0.5322,
+0.438,
+0.0298
+],
+"category": "Low Risk",
+"rate_last": 17.9,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Banka",
+"lat": 24.8328273,
+"lon": 86.8161114,
+"probs": [
+0.372,
+0.5524,
+0.0757
+],
+"category": "Medium Risk",
+"rate_last": 21.82,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Begusarai",
+"lat": 25.5125411,
+"lon": 86.0883392,
+"probs": [
+0.5545,
+0.3977,
+0.0478
+],
+"category": "Low Risk",
+"rate_last": 16.06,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Bhagalpur",
+"lat": 25.2861354,
+"lon": 87.1304229,
+"probs": [
+0.0763,
+0.4739,
+0.4498
+],
+"category": "Medium Risk",
+"rate_last": 32.7,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Bhojpur",
+"lat": 25.4501182,
+"lon": 84.5635193,
+"probs": [
+0.0815,
+0.8034,
+0.115
+],
+"category": "Medium Risk",
+"rate_last": 32.63,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Buxar",
+"lat": 25.5044834,
+"lon": 84.1097525,
+"probs": [
+0.137,
+0.7838,
+0.0792
+],
+"category": "Medium Risk",
+"rate_last": 29.06,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Darbhanga",
+"lat": 26.0829899,
+"lon": 86.0324951,
+"probs": [
+0.0931,
+0.8564,
+0.0506
+],
+"category": "Medium Risk",
+"rate_last": 28.41,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Gaya",
+"lat": 24.679389,
+"lon": 85.0115833,
+"probs": [
+0.3059,
+0.6183,
+0.0758
+],
+"category": "Medium Risk",
+"rate_last": 28.67,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Gopalganj",
+"lat": 26.4211166,
+"lon": 84.3739133,
+"probs": [
+0.4949,
+0.4148,
+0.0903
+],
+"category": "Low Risk",
+"rate_last": 21.54,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Jamui",
+"lat": 24.7562514,
+"lon": 86.3011128,
+"probs": [
+0.447,
+0.4969,
+0.0561
+],
+"category": "Medium Risk",
+"rate_last": 20.61,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Katihar",
+"lat": 25.5586421,
+"lon": 87.6457196,
+"probs": [
+0.2609,
+0.6063,
+0.1327
+],
+"category": "Medium Risk",
+"rate_last": 24.79,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Khagaria",
+"lat": 25.4930513,
+"lon": 86.6982264,
+"probs": [
+0.4499,
+0.4165,
+0.1336
+],
+"category": "Low Risk",
+"rate_last": 22.63,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Kishanganj",
+"lat": 26.2984144,
+"lon": 87.9466715,
+"probs": [
+0.2423,
+0.7334,
+0.0242
+],
+"category": "Medium Risk",
+"rate_last": 22.34,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Lakhisarai",
+"lat": 25.1543938,
+"lon": 86.1744959,
+"probs": [
+0.2471,
+0.5622,
+0.1907
+],
+"category": "Medium Risk",
+"rate_last": 27.3,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Madhepura",
+"lat": 25.7806118,
+"lon": 86.9364753,
+"probs": [
+0.5546,
+0.4275,
+0.0179
+],
+"category": "Low Risk",
+"rate_last": 19.19,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Madhubani",
+"lat": 26.3503076,
+"lon": 86.2296424,
+"probs": [
+0.5493,
+0.417,
+0.0338
+],
+"category": "Low Risk",
+"rate_last": 18.74,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Munger",
+"lat": 25.2202864,
+"lon": 86.5161484,
+"probs": [
+0.2302,
+0.467,
+0.3028
+],
+"category": "Medium Risk",
+"rate_last": 25.85,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Muzaffarpur",
+"lat": 26.1482548,
+"lon": 85.3316097,
+"probs": [
+0.0857,
+0.5025,
+0.4118
+],
+"category": "Medium Risk",
+"rate_last": 36.93,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Nalanda",
+"lat": 25.211599,
+"lon": 85.4484611,
+"probs": [
+0.086,
+0.262,
+0.6521
+],
+"category": "High Risk",
+"rate_last": 41.26,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Nawadah",
+"lat": 24.8858896,
+"lon": 85.5481255,
+"probs": [
+0.4562,
+0.4828,
+0.061
+],
+"category": "Medium Risk",
+"rate_last": 26.14,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Patna",
+"lat": 25.4680538,
+"lon": 85.1952852,
+"probs": [
+0.0836,
+0.1922,
+0.7241
+],
+"category": "High Risk",
+"rate_last": 54.03,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Purnea",
+"lat": 25.7773312,
+"lon": 87.4731227,
+"probs": [
+0.4835,
+0.4726,
+0.0439
+],
+"category": "Low Risk",
+"rate_last": 23.86,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Rohtas",
+"lat": 24.9394143,
+"lon": 84.0197031,
+"probs": [
+0.4236,
+0.5237,
+0.0527
+],
+"category": "Medium Risk",
+"rate_last": 21.59,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Saharsa",
+"lat": 25.8330757,
+"lon": 86.6143751,
+"probs": [
+0.6791,
+0.3074,
+0.0135
+],
+"category": "Low Risk",
+"rate_last": 17.39,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Samastipur",
+"lat": 25.7747885,
+"lon": 85.8672314,
+"probs": [
+0.6136,
+0.3625,
+0.0238
+],
+"category": "Low Risk",
+"rate_last": 19.77,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Saran",
+"lat": 25.9214451,
+"lon": 84.7759731,
+"probs": [
+0.1524,
+0.5694,
+0.2782
+],
+"category": "Medium Risk",
+"rate_last": 35.4,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Sheikhpura",
+"lat": 25.1250741,
+"lon": 85.8160771,
+"probs": [
+0.3477,
+0.5456,
+0.1067
+],
+"category": "Medium Risk",
+"rate_last": 22.27,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Sheohar",
+"lat": 26.4934234,
+"lon": 85.2717561,
+"probs": [
+0.4375,
+0.5134,
+0.0491
+],
+"category": "Medium Risk",
+"rate_last": 26.42,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Sitamarhi",
+"lat": 26.5712894,
+"lon": 85.6001549,
+"probs": [
+0.2245,
+0.5453,
+0.2302
+],
+"category": "Medium Risk",
+"rate_last": 31.06,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Siwan",
+"lat": 26.131008,
+"lon": 84.3910745,
+"probs": [
+0.4785,
+0.5179,
+0.0036
+],
+"category": "Medium Risk",
+"rate_last": 17.34,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Supaul",
+"lat": 26.2768089,
+"lon": 86.7959614,
+"probs": [
+0.6119,
+0.3703,
+0.0178
+],
+"category": "Low Risk",
+"rate_last": 19.15,
+"year_last": 2020
+},
+{
+"state": "BIHAR",
+"district": "Vaishali",
+"lat": 25.7491703,
+"lon": 85.3972164,
+"probs": [
+0.0476,
+0.5942,
+0.3582
+],
+"category": "Medium Risk",
+"rate_last": 37.3,
+"year_last": 2020
+},
+{
+"state": "Chandigarh",
+"district": "Chandigarh",
+"lat": 30.729844,
+"lon": 76.7841457,
+"probs": [
+0.0011,
+0.0112,
+0.9877
+],
+"category": "High Risk",
+"rate_last": 74.42,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Bilaspur",
+"lat": 22.1638486,
+"lon": 82.1365923,
+"probs": [
+0.0012,
+0.0955,
+0.9033
+],
+"category": "High Risk",
+"rate_last": 54.44,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Dantewara",
+"lat": 18.8818778,
+"lon": 81.3472132,
+"probs": [
+0.9368,
+0.0632,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 7.17,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Dhamtari",
+"lat": 20.5326259,
+"lon": 81.7155987,
+"probs": [
+0.0632,
+0.6803,
+0.2565
+],
+"category": "Medium Risk",
+"rate_last": 35.59,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Durg",
+"lat": 21.1982964,
+"lon": 81.4007922,
+"probs": [
+0.0234,
+0.73,
+0.2465
+],
+"category": "Medium Risk",
+"rate_last": 33.18,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Jashpur",
+"lat": 22.770251,
+"lon": 83.9708013,
+"probs": [
+0.0079,
+0.2577,
+0.7344
+],
+"category": "High Risk",
+"rate_last": 44.96,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Kanker",
+"lat": 20.0915,
+"lon": 80.677242,
+"probs": [
+0.0556,
+0.6212,
+0.3232
+],
+"category": "Medium Risk",
+"rate_last": 36.78,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Korba",
+"lat": 22.5198217,
+"lon": 82.6350029,
+"probs": [
+0.0224,
+0.2718,
+0.7059
+],
+"category": "High Risk",
+"rate_last": 43.29,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Koriya",
+"lat": 23.476254,
+"lon": 82.4776374,
+"probs": [
+0.0012,
+0.1006,
+0.8982
+],
+"category": "High Risk",
+"rate_last": 76.12,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Mahasamund",
+"lat": 21.1922846,
+"lon": 82.4890263,
+"probs": [
+0.103,
+0.6637,
+0.2333
+],
+"category": "Medium Risk",
+"rate_last": 32.71,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Raigarh",
+"lat": 22.2361795,
+"lon": 83.3529534,
+"probs": [
+0.0451,
+0.4082,
+0.5466
+],
+"category": "High Risk",
+"rate_last": 56.27,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Raipur",
+"lat": 21.2809089,
+"lon": 81.8164073,
+"probs": [
+0.0143,
+0.5359,
+0.4498
+],
+"category": "Medium Risk",
+"rate_last": 36.24,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Rajnandgaon",
+"lat": 21.0684425,
+"lon": 80.7970779,
+"probs": [
+0.06,
+0.5647,
+0.3754
+],
+"category": "Medium Risk",
+"rate_last": 33.13,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Sarguja",
+"lat": null,
+"lon": null,
+"probs": [
+0.1573,
+0.763,
+0.0798
+],
+"category": "Medium Risk",
+"rate_last": 24.07,
+"year_last": 2020
+},
+{
+"state": "DAMAN & DIU",
+"district": "D&N Haveli",
+"lat": null,
+"lon": null,
+"probs": [
+0.9489,
+0.0511,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 6.07,
+"year_last": 2020
+},
+{
+"state": "DAMAN & DIU",
+"district": "Daman",
+"lat": 20.4172444,
+"lon": 72.8374145,
+"probs": [
+0.057,
+0.118,
+0.825
+],
+"category": "High Risk",
+"rate_last": 55.71,
+"year_last": 2020
+},
+{
+"state": "DELHI",
+"district": "New Delhi",
+"lat": 28.5915539,
+"lon": 77.1321486,
+"probs": [
+0.0007,
+0.0792,
+0.9201
+],
+"category": "High Risk",
+"rate_last": 93.49,
+"year_last": 2020
+},
+{
+"state": "GOA",
+"district": "South Goa",
+"lat": 15.3376121,
+"lon": 73.9937035,
+"probs": [
+0.0767,
+0.8138,
+0.1094
+],
+"category": "Medium Risk",
+"rate_last": 28.59,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Ahmedabad",
+"lat": 22.745539,
+"lon": 72.2974907,
+"probs": [
+0.0067,
+0.2136,
+0.7797
+],
+"category": "High Risk",
+"rate_last": 43.98,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Amreli",
+"lat": 21.4176122,
+"lon": 71.249609,
+"probs": [
+0.1091,
+0.8516,
+0.0394
+],
+"category": "Medium Risk",
+"rate_last": 23.83,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Banaskantha",
+"lat": 24.2693869,
+"lon": 72.5367513,
+"probs": [
+0.0904,
+0.8648,
+0.0448
+],
+"category": "Medium Risk",
+"rate_last": 26.52,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Bharuch",
+"lat": 21.8357373,
+"lon": 72.8820876,
+"probs": [
+0.6797,
+0.32,
+0.0003
+],
+"category": "Low Risk",
+"rate_last": 14.46,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Bhavnagar",
+"lat": 21.5656705,
+"lon": 71.9077622,
+"probs": [
+0.7089,
+0.247,
+0.0441
+],
+"category": "Low Risk",
+"rate_last": 16.91,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Gandhinagar",
+"lat": 23.2819525,
+"lon": 72.6536309,
+"probs": [
+0.696,
+0.2843,
+0.0196
+],
+"category": "Low Risk",
+"rate_last": 17.13,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Jamnagar",
+"lat": 22.32997,
+"lon": 70.1327524,
+"probs": [
+0.8168,
+0.1682,
+0.015
+],
+"category": "Low Risk",
+"rate_last": 9.43,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Junagadh",
+"lat": 21.3364779,
+"lon": 70.4250428,
+"probs": [
+0.1349,
+0.7795,
+0.0856
+],
+"category": "Medium Risk",
+"rate_last": 22.83,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Kheda",
+"lat": 22.8532503,
+"lon": 72.9953586,
+"probs": [
+0.835,
+0.1635,
+0.0015
+],
+"category": "Low Risk",
+"rate_last": 12.46,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Mehsana",
+"lat": 23.6013329,
+"lon": 72.3899817,
+"probs": [
+0.8201,
+0.1492,
+0.0307
+],
+"category": "Low Risk",
+"rate_last": 10.18,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Panchmahal",
+"lat": 22.6978099,
+"lon": 73.5980682,
+"probs": [
+0.8372,
+0.1597,
+0.0031
+],
+"category": "Low Risk",
+"rate_last": 8.16,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Rajkot",
+"lat": 22.069288,
+"lon": 71.0288686,
+"probs": [
+0.3991,
+0.5556,
+0.0452
+],
+"category": "Medium Risk",
+"rate_last": 19.77,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Sabarkantha",
+"lat": 23.8688505,
+"lon": 73.013784,
+"probs": [
+0.877,
+0.1229,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 8.59,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Surat",
+"lat": 21.1923647,
+"lon": 72.9551023,
+"probs": [
+0.2909,
+0.6259,
+0.0832
+],
+"category": "Medium Risk",
+"rate_last": 21.12,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Surendranagar",
+"lat": 22.8251395,
+"lon": 71.6209736,
+"probs": [
+0.8203,
+0.1771,
+0.0026
+],
+"category": "Low Risk",
+"rate_last": 11.41,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Vadodara",
+"lat": 22.3179455,
+"lon": 73.3048674,
+"probs": [
+0.2072,
+0.7767,
+0.0161
+],
+"category": "Medium Risk",
+"rate_last": 21.27,
+"year_last": 2020
+},
+{
+"state": "GUJARAT",
+"district": "Valsad",
+"lat": 20.4321957,
+"lon": 73.1409893,
+"probs": [
+0.8935,
+0.1064,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 6.07,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Ambala",
+"lat": 30.3435002,
+"lon": 76.9493554,
+"probs": [
+0.0006,
+0.0063,
+0.9931
+],
+"category": "High Risk",
+"rate_last": 99.06,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Bhiwani",
+"lat": 28.7328101,
+"lon": 75.8928296,
+"probs": [
+0.0062,
+0.0503,
+0.9434
+],
+"category": "High Risk",
+"rate_last": 68.39,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Faridabad",
+"lat": 28.3568524,
+"lon": 77.3264937,
+"probs": [
+0.0006,
+0.0071,
+0.9923
+],
+"category": "High Risk",
+"rate_last": 91.66,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Fatehabad",
+"lat": 29.5359209,
+"lon": 75.5752901,
+"probs": [
+0.0015,
+0.0667,
+0.9317
+],
+"category": "High Risk",
+"rate_last": 52.6,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Gurugram",
+"lat": 28.4492944,
+"lon": 77.0306587,
+"probs": [
+0.001,
+0.0157,
+0.9832
+],
+"category": "High Risk",
+"rate_last": 115.66,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Hissar",
+"lat": 29.7852905,
+"lon": 76.4743457,
+"probs": [
+0.0011,
+0.0253,
+0.9736
+],
+"category": "High Risk",
+"rate_last": 69.49,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Jhajjar",
+"lat": 28.5964461,
+"lon": 76.6505366,
+"probs": [
+0.0007,
+0.0102,
+0.9892
+],
+"category": "High Risk",
+"rate_last": 101.83,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Jind",
+"lat": 29.4494987,
+"lon": 76.3736217,
+"probs": [
+0.0011,
+0.0753,
+0.9236
+],
+"category": "High Risk",
+"rate_last": 59.36,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Kaithal",
+"lat": 29.8536764,
+"lon": 76.4684323,
+"probs": [
+0.0005,
+0.0074,
+0.9921
+],
+"category": "High Risk",
+"rate_last": 112.25,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Karnal",
+"lat": 29.7255766,
+"lon": 76.9106924,
+"probs": [
+0.0005,
+0.0127,
+0.9869
+],
+"category": "High Risk",
+"rate_last": 109.85,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Kurukshetra",
+"lat": 30.0606702,
+"lon": 76.7631053,
+"probs": [
+0.0003,
+0.0032,
+0.9965
+],
+"category": "High Risk",
+"rate_last": 152.43,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Mahendergarh",
+"lat": 28.2726226,
+"lon": 76.1493925,
+"probs": [
+0.0074,
+0.076,
+0.9165
+],
+"category": "High Risk",
+"rate_last": 60.93,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Panchkula",
+"lat": 30.689535,
+"lon": 76.9947922,
+"probs": [
+0.0005,
+0.0054,
+0.9942
+],
+"category": "High Risk",
+"rate_last": 99.3,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Panipat",
+"lat": 29.3472909,
+"lon": 76.8871622,
+"probs": [
+0.0006,
+0.0091,
+0.9903
+],
+"category": "High Risk",
+"rate_last": 163.25,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Rewari",
+"lat": 28.2180521,
+"lon": 76.5816859,
+"probs": [
+0.0004,
+0.0043,
+0.9953
+],
+"category": "High Risk",
+"rate_last": 125.3,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Rohtak",
+"lat": 28.8900602,
+"lon": 76.5873106,
+"probs": [
+0.0014,
+0.0191,
+0.9795
+],
+"category": "High Risk",
+"rate_last": 156.12,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Sirsa",
+"lat": 29.6063041,
+"lon": 74.9036568,
+"probs": [
+0.001,
+0.0448,
+0.9542
+],
+"category": "High Risk",
+"rate_last": 80.43,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Sonipat",
+"lat": 29.0414186,
+"lon": 76.922715,
+"probs": [
+0.001,
+0.0242,
+0.9748
+],
+"category": "High Risk",
+"rate_last": 118.26,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Yamunanagar",
+"lat": 30.2158611,
+"lon": 77.3256507,
+"probs": [
+0.0003,
+0.0024,
+0.9973
+],
+"category": "High Risk",
+"rate_last": 133.14,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Bilaspur",
+"lat": 31.3380959,
+"lon": 76.7611631,
+"probs": [
+0.0052,
+0.0261,
+0.9688
+],
+"category": "High Risk",
+"rate_last": 68.98,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Chamba",
+"lat": 32.6923316,
+"lon": 76.1631552,
+"probs": [
+0.0267,
+0.678,
+0.2952
+],
+"category": "Medium Risk",
+"rate_last": 39.88,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Hamirpur",
+"lat": 31.6539866,
+"lon": 76.5403633,
+"probs": [
+0.0365,
+0.4983,
+0.4653
+],
+"category": "Medium Risk",
+"rate_last": 37.48,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Kangra",
+"lat": 32.0768665,
+"lon": 76.2985872,
+"probs": [
+0.062,
+0.7744,
+0.1637
+],
+"category": "Medium Risk",
+"rate_last": 35.26,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Kinnaur",
+"lat": 31.593013,
+"lon": 78.3281417,
+"probs": [
+0.0119,
+0.0977,
+0.8904
+],
+"category": "High Risk",
+"rate_last": 55.31,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Kullu",
+"lat": 31.8778325,
+"lon": 77.4495659,
+"probs": [
+0.0046,
+0.0849,
+0.9105
+],
+"category": "High Risk",
+"rate_last": 65.38,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Lahaul & Spiti",
+"lat": 32.509934,
+"lon": 77.0243657,
+"probs": [
+0.7379,
+0.2347,
+0.0274
+],
+"category": "Low Risk",
+"rate_last": 13.53,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Mandi",
+"lat": 31.6516617,
+"lon": 77.0092542,
+"probs": [
+0.0121,
+0.1456,
+0.8423
+],
+"category": "High Risk",
+"rate_last": 58.0,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Shimla",
+"lat": 31.2387672,
+"lon": 77.7185684,
+"probs": [
+0.0073,
+0.1238,
+0.8688
+],
+"category": "High Risk",
+"rate_last": 65.01,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Sirmaur",
+"lat": 30.6991321,
+"lon": 77.4465304,
+"probs": [
+0.0143,
+0.1854,
+0.8003
+],
+"category": "High Risk",
+"rate_last": 54.76,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Solan",
+"lat": 31.0568119,
+"lon": 76.850301,
+"probs": [
+0.0713,
+0.7422,
+0.1865
+],
+"category": "Medium Risk",
+"rate_last": 29.1,
+"year_last": 2020
+},
+{
+"state": "HIMACHAL PRADESH",
+"district": "Una",
+"lat": 31.5834642,
+"lon": 76.2351452,
+"probs": [
+0.0374,
+0.5588,
+0.4039
+],
+"category": "Medium Risk",
+"rate_last": 37.54,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Anantnag",
+"lat": 33.8096849,
+"lon": 75.2494527,
+"probs": [
+0.0297,
+0.3767,
+0.5936
+],
+"category": "High Risk",
+"rate_last": 41.43,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Budgam",
+"lat": 33.9098746,
+"lon": 74.6270357,
+"probs": [
+0.017,
+0.1781,
+0.8049
+],
+"category": "High Risk",
+"rate_last": 101.23,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Baramulla",
+"lat": 34.1774032,
+"lon": 74.3150048,
+"probs": [
+0.0687,
+0.4002,
+0.5311
+],
+"category": "High Risk",
+"rate_last": 40.0,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Doda",
+"lat": 33.1341373,
+"lon": 75.587915,
+"probs": [
+0.1215,
+0.8307,
+0.0477
+],
+"category": "Medium Risk",
+"rate_last": 24.36,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Jammu",
+"lat": 32.7681864,
+"lon": 74.9211318,
+"probs": [
+0.0097,
+0.4079,
+0.5824
+],
+"category": "High Risk",
+"rate_last": 39.54,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Kathua",
+"lat": 32.5825837,
+"lon": 75.6104797,
+"probs": [
+0.0278,
+0.6764,
+0.2958
+],
+"category": "Medium Risk",
+"rate_last": 39.51,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Kupwara",
+"lat": 34.5140696,
+"lon": 74.191367,
+"probs": [
+0.0348,
+0.2603,
+0.7049
+],
+"category": "High Risk",
+"rate_last": 63.09,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Pulwama",
+"lat": 33.9490472,
+"lon": 75.0418335,
+"probs": [
+0.5969,
+0.3455,
+0.0577
+],
+"category": "Low Risk",
+"rate_last": 17.03,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Rajouri",
+"lat": 33.2663678,
+"lon": 74.343847,
+"probs": [
+0.0113,
+0.0217,
+0.9669
+],
+"category": "High Risk",
+"rate_last": 76.12,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Srinagar",
+"lat": 34.1178785,
+"lon": 74.9659189,
+"probs": [
+0.0164,
+0.2267,
+0.7569
+],
+"category": "High Risk",
+"rate_last": 51.54,
+"year_last": 2020
+},
+{
+"state": "JAMMU & KASHMIR",
+"district": "Udhampur",
+"lat": 32.911964,
+"lon": 75.3265845,
+"probs": [
+0.1727,
+0.7451,
+0.0821
+],
+"category": "Medium Risk",
+"rate_last": 26.18,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Bokaro",
+"lat": 23.6991279,
+"lon": 85.9910689,
+"probs": [
+0.0567,
+0.3657,
+0.5776
+],
+"category": "High Risk",
+"rate_last": 47.54,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Chatra",
+"lat": 24.1062316,
+"lon": 84.8623379,
+"probs": [
+0.2246,
+0.6882,
+0.0873
+],
+"category": "Medium Risk",
+"rate_last": 27.88,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Deoghar",
+"lat": 24.3284257,
+"lon": 86.7182506,
+"probs": [
+0.0209,
+0.1416,
+0.8375
+],
+"category": "High Risk",
+"rate_last": 97.03,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Dhanbad",
+"lat": 23.8451969,
+"lon": 86.4636588,
+"probs": [
+0.0817,
+0.7475,
+0.1708
+],
+"category": "Medium Risk",
+"rate_last": 34.25,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Dumka",
+"lat": 24.3159312,
+"lon": 87.2720833,
+"probs": [
+0.5803,
+0.4154,
+0.0042
+],
+"category": "Low Risk",
+"rate_last": 18.44,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Garhwa",
+"lat": 24.053577,
+"lon": 83.6526818,
+"probs": [
+0.0341,
+0.1793,
+0.7867
+],
+"category": "High Risk",
+"rate_last": 78.38,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Giridih",
+"lat": 24.3314546,
+"lon": 86.1548117,
+"probs": [
+0.2492,
+0.55,
+0.2009
+],
+"category": "Medium Risk",
+"rate_last": 27.44,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Godda",
+"lat": 24.8645886,
+"lon": 87.2984838,
+"probs": [
+0.1231,
+0.7593,
+0.1177
+],
+"category": "Medium Risk",
+"rate_last": 28.18,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Gumla",
+"lat": 23.1603759,
+"lon": 84.4599565,
+"probs": [
+0.5527,
+0.4172,
+0.03
+],
+"category": "Low Risk",
+"rate_last": 20.12,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Hazaribagh",
+"lat": 24.0866962,
+"lon": 85.4912231,
+"probs": [
+0.2265,
+0.7244,
+0.0491
+],
+"category": "Medium Risk",
+"rate_last": 23.79,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Koderma",
+"lat": 24.4931239,
+"lon": 85.5560811,
+"probs": [
+0.2344,
+0.6097,
+0.1559
+],
+"category": "Medium Risk",
+"rate_last": 26.02,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Lohardagga",
+"lat": null,
+"lon": null,
+"probs": [
+0.174,
+0.4351,
+0.3909
+],
+"category": "Medium Risk",
+"rate_last": 31.11,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Pakur",
+"lat": 24.5325908,
+"lon": 87.593232,
+"probs": [
+0.114,
+0.7935,
+0.0925
+],
+"category": "Medium Risk",
+"rate_last": 26.81,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Palamu",
+"lat": 24.2212983,
+"lon": 84.1725565,
+"probs": [
+0.3906,
+0.5527,
+0.0568
+],
+"category": "Medium Risk",
+"rate_last": 24.26,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Ranchi",
+"lat": 23.3007039,
+"lon": 85.3738838,
+"probs": [
+0.1233,
+0.7664,
+0.1104
+],
+"category": "Medium Risk",
+"rate_last": 31.82,
+"year_last": 2020
+},
+{
+"state": "JHARKHAND",
+"district": "Sahebganj",
+"lat": 25.0320437,
+"lon": 87.691764,
+"probs": [
+0.0266,
+0.3613,
+0.6122
+],
+"category": "High Risk",
+"rate_last": 44.21,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Bagalkot",
+"lat": 16.8084044,
+"lon": 75.7175058,
+"probs": [
+0.3175,
+0.6298,
+0.0527
+],
+"category": "Medium Risk",
+"rate_last": 23.6,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Bengaluru",
+"lat": 13.0222347,
+"lon": 77.5671832,
+"probs": [
+0.001,
+0.056,
+0.943
+],
+"category": "High Risk",
+"rate_last": 59.25,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Belagavi",
+"lat": 16.1587846,
+"lon": 74.888862,
+"probs": [
+0.2223,
+0.7542,
+0.0235
+],
+"category": "Medium Risk",
+"rate_last": 22.04,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Ballari",
+"lat": 15.3483166,
+"lon": 76.8054883,
+"probs": [
+0.1172,
+0.761,
+0.1218
+],
+"category": "Medium Risk",
+"rate_last": 28.87,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Bidar",
+"lat": 18.0207297,
+"lon": 77.2487204,
+"probs": [
+0.206,
+0.6871,
+0.1068
+],
+"category": "Medium Risk",
+"rate_last": 22.42,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Vijayapura",
+"lat": 16.814415,
+"lon": 75.8933856,
+"probs": [
+0.1355,
+0.7721,
+0.0924
+],
+"category": "Medium Risk",
+"rate_last": 27.94,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Chamarajnagar",
+"lat": 11.809085,
+"lon": 76.6954871,
+"probs": [
+0.0506,
+0.5305,
+0.419
+],
+"category": "Medium Risk",
+"rate_last": 37.22,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Chikkamagaluru",
+"lat": 13.4058699,
+"lon": 75.638758,
+"probs": [
+0.1071,
+0.4006,
+0.4924
+],
+"category": "High Risk",
+"rate_last": 36.75,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Chitradurga",
+"lat": 14.3049174,
+"lon": 76.5296667,
+"probs": [
+0.0715,
+0.3768,
+0.5517
+],
+"category": "High Risk",
+"rate_last": 42.47,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Dakshina Kannada",
+"lat": 12.8226434,
+"lon": 75.2265036,
+"probs": [
+0.7646,
+0.2311,
+0.0043
+],
+"category": "Low Risk",
+"rate_last": 17.62,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Dharwad",
+"lat": 15.3707296,
+"lon": 75.1332867,
+"probs": [
+0.7688,
+0.2287,
+0.0025
+],
+"category": "Low Risk",
+"rate_last": 18.18,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Gadag",
+"lat": 15.416692,
+"lon": 75.6815801,
+"probs": [
+0.836,
+0.1578,
+0.0062
+],
+"category": "Low Risk",
+"rate_last": 15.89,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Hassan",
+"lat": 13.0301852,
+"lon": 76.1744968,
+"probs": [
+0.0203,
+0.3124,
+0.6673
+],
+"category": "High Risk",
+"rate_last": 48.46,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Haveri",
+"lat": 14.7180268,
+"lon": 75.3656423,
+"probs": [
+0.4837,
+0.4988,
+0.0175
+],
+"category": "Medium Risk",
+"rate_last": 20.47,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Kodagu",
+"lat": 12.3827332,
+"lon": 75.6640715,
+"probs": [
+0.1189,
+0.5728,
+0.3083
+],
+"category": "Medium Risk",
+"rate_last": 33.24,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Kolar",
+"lat": 13.1805066,
+"lon": 78.2669329,
+"probs": [
+0.9463,
+0.0537,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 8.16,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Mandya",
+"lat": 12.6368939,
+"lon": 76.7275477,
+"probs": [
+0.0611,
+0.3427,
+0.5961
+],
+"category": "High Risk",
+"rate_last": 43.85,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Mysuru",
+"lat": 12.1968318,
+"lon": 76.6120468,
+"probs": [
+0.0684,
+0.74,
+0.1916
+],
+"category": "Medium Risk",
+"rate_last": 32.4,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Raichur",
+"lat": 16.0547194,
+"lon": 76.9003647,
+"probs": [
+0.0421,
+0.7437,
+0.2142
+],
+"category": "Medium Risk",
+"rate_last": 34.3,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Shimoga",
+"lat": 14.0556503,
+"lon": 75.2380553,
+"probs": [
+0.0225,
+0.1943,
+0.7833
+],
+"category": "High Risk",
+"rate_last": 46.8,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Tumakuru",
+"lat": 13.4192512,
+"lon": 76.8810004,
+"probs": [
+0.5615,
+0.4281,
+0.0104
+],
+"category": "Low Risk",
+"rate_last": 18.1,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Udupi",
+"lat": 13.5269784,
+"lon": 74.8731879,
+"probs": [
+0.422,
+0.5342,
+0.0438
+],
+"category": "Medium Risk",
+"rate_last": 21.52,
+"year_last": 2020
+},
+{
+"state": "KARNATAKA",
+"district": "Uttara Kannada",
+"lat": 14.7253795,
+"lon": 74.6403389,
+"probs": [
+0.2436,
+0.6424,
+0.114
+],
+"category": "Medium Risk",
+"rate_last": 24.15,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Alapuzha",
+"lat": 9.5649344,
+"lon": 76.5444815,
+"probs": [
+0.0482,
+0.3929,
+0.5589
+],
+"category": "High Risk",
+"rate_last": 39.37,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Ernakulam",
+"lat": 10.0383947,
+"lon": 76.5074145,
+"probs": [
+0.0272,
+0.1047,
+0.868
+],
+"category": "High Risk",
+"rate_last": 52.7,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Idukki",
+"lat": 9.8154785,
+"lon": 76.9991599,
+"probs": [
+0.0121,
+0.1781,
+0.8098
+],
+"category": "High Risk",
+"rate_last": 56.17,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Kannur",
+"lat": 11.9863343,
+"lon": 75.5479704,
+"probs": [
+0.0302,
+0.582,
+0.3878
+],
+"category": "Medium Risk",
+"rate_last": 31.84,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Kasargod",
+"lat": 12.4936927,
+"lon": 74.9850467,
+"probs": [
+0.0082,
+0.2004,
+0.7914
+],
+"category": "High Risk",
+"rate_last": 44.16,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Kollam",
+"lat": 8.9674039,
+"lon": 76.8585783,
+"probs": [
+0.0031,
+0.0497,
+0.9472
+],
+"category": "High Risk",
+"rate_last": 62.82,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Kottayam",
+"lat": 9.6287383,
+"lon": 76.6455326,
+"probs": [
+0.0937,
+0.5036,
+0.4027
+],
+"category": "Medium Risk",
+"rate_last": 29.03,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Kozhikode",
+"lat": 11.4655936,
+"lon": 75.89194,
+"probs": [
+0.0016,
+0.0642,
+0.9342
+],
+"category": "High Risk",
+"rate_last": 62.37,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Malappuram",
+"lat": 11.1065685,
+"lon": 76.1101742,
+"probs": [
+0.0032,
+0.0667,
+0.9302
+],
+"category": "High Risk",
+"rate_last": 51.42,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Palakkad",
+"lat": 10.7873692,
+"lon": 76.4742172,
+"probs": [
+0.0517,
+0.612,
+0.3363
+],
+"category": "Medium Risk",
+"rate_last": 30.88,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Pathanamthitta",
+"lat": 9.2780841,
+"lon": 76.9737443,
+"probs": [
+0.0361,
+0.4465,
+0.5174
+],
+"category": "High Risk",
+"rate_last": 44.68,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Thrissur",
+"lat": 10.4786969,
+"lon": 76.2736512,
+"probs": [
+0.0021,
+0.1431,
+0.8548
+],
+"category": "High Risk",
+"rate_last": 48.25,
+"year_last": 2020
+},
+{
+"state": "KERALA",
+"district": "Wayanadu",
+"lat": 10.8942004,
+"lon": 75.927851,
+"probs": [
+0.0036,
+0.0658,
+0.9307
+],
+"category": "High Risk",
+"rate_last": 53.42,
+"year_last": 2020
+},
+{
+"state": "Lakshadweep",
+"district": "Lakshadweep",
+"lat": 10.8132489,
+"lon": 73.6804621,
+"probs": [
+0.3901,
+0.5074,
+0.1024
+],
+"category": "Medium Risk",
+"rate_last": 23.71,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Balaghat",
+"lat": 21.8611589,
+"lon": 80.3237105,
+"probs": [
+0.0062,
+0.026,
+0.9678
+],
+"category": "High Risk",
+"rate_last": 73.95,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Barwani",
+"lat": 21.7514248,
+"lon": 74.8915957,
+"probs": [
+0.0604,
+0.7093,
+0.2303
+],
+"category": "Medium Risk",
+"rate_last": 33.59,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Betul",
+"lat": 21.8797472,
+"lon": 77.8753651,
+"probs": [
+0.0089,
+0.0861,
+0.905
+],
+"category": "High Risk",
+"rate_last": 51.95,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Bhind",
+"lat": 26.3518828,
+"lon": 78.6863189,
+"probs": [
+0.0435,
+0.3168,
+0.6396
+],
+"category": "High Risk",
+"rate_last": 42.92,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Bhopal",
+"lat": 23.4839759,
+"lon": 77.3928507,
+"probs": [
+0.0005,
+0.0081,
+0.9915
+],
+"category": "High Risk",
+"rate_last": 109.32,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Chhatarpur",
+"lat": 24.7606089,
+"lon": 79.6781776,
+"probs": [
+0.0074,
+0.0121,
+0.9804
+],
+"category": "High Risk",
+"rate_last": 52.2,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Chhindwara",
+"lat": 22.2071897,
+"lon": 78.798833,
+"probs": [
+0.0196,
+0.2842,
+0.6962
+],
+"category": "High Risk",
+"rate_last": 38.58,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Damoh",
+"lat": 23.7981005,
+"lon": 79.5419356,
+"probs": [
+0.0004,
+0.0017,
+0.9979
+],
+"category": "High Risk",
+"rate_last": 79.42,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Datia",
+"lat": 25.9182947,
+"lon": 78.6644962,
+"probs": [
+0.044,
+0.2429,
+0.713
+],
+"category": "High Risk",
+"rate_last": 48.96,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Dewas",
+"lat": 22.8057498,
+"lon": 76.2940408,
+"probs": [
+0.0007,
+0.0111,
+0.9882
+],
+"category": "High Risk",
+"rate_last": 69.48,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Dhar",
+"lat": 22.5786572,
+"lon": 75.2258637,
+"probs": [
+0.0669,
+0.5471,
+0.3861
+],
+"category": "Medium Risk",
+"rate_last": 39.42,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Dindori",
+"lat": 22.9070871,
+"lon": 80.8846924,
+"probs": [
+0.0078,
+0.0352,
+0.9569
+],
+"category": "High Risk",
+"rate_last": 59.86,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Guna",
+"lat": 24.5001772,
+"lon": 77.2600959,
+"probs": [
+0.0017,
+0.0432,
+0.9551
+],
+"category": "High Risk",
+"rate_last": 59.79,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Gwalior",
+"lat": 26.0287495,
+"lon": 78.1570654,
+"probs": [
+0.0002,
+0.0018,
+0.998
+],
+"category": "High Risk",
+"rate_last": 159.72,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Harda",
+"lat": 22.2427973,
+"lon": 77.1179173,
+"probs": [
+0.0069,
+0.0911,
+0.902
+],
+"category": "High Risk",
+"rate_last": 55.9,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Hoshangabad",
+"lat": 22.6503147,
+"lon": 77.7509281,
+"probs": [
+0.0004,
+0.0159,
+0.9838
+],
+"category": "High Risk",
+"rate_last": 79.03,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Indore",
+"lat": 22.7108119,
+"lon": 75.8076918,
+"probs": [
+0.0005,
+0.0081,
+0.9914
+],
+"category": "High Risk",
+"rate_last": 115.0,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Jabalpur",
+"lat": 23.2230231,
+"lon": 79.9825642,
+"probs": [
+0.0004,
+0.0059,
+0.9937
+],
+"category": "High Risk",
+"rate_last": 81.36,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Jhabua",
+"lat": 22.8869652,
+"lon": 74.7243249,
+"probs": [
+0.5208,
+0.4529,
+0.0263
+],
+"category": "Low Risk",
+"rate_last": 17.76,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Katni",
+"lat": 23.7176393,
+"lon": 80.2610181,
+"probs": [
+0.0076,
+0.0803,
+0.912
+],
+"category": "High Risk",
+"rate_last": 49.44,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Mandla",
+"lat": 22.6871074,
+"lon": 80.5816341,
+"probs": [
+0.0395,
+0.2032,
+0.7573
+],
+"category": "High Risk",
+"rate_last": 49.07,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Mandsaur",
+"lat": 24.2628148,
+"lon": 75.385692,
+"probs": [
+0.016,
+0.5693,
+0.4147
+],
+"category": "Medium Risk",
+"rate_last": 36.99,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Morena",
+"lat": 26.3849794,
+"lon": 77.8612721,
+"probs": [
+0.001,
+0.2079,
+0.7911
+],
+"category": "High Risk",
+"rate_last": 43.83,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Narsinghpur",
+"lat": 22.934556,
+"lon": 79.0867849,
+"probs": [
+0.0088,
+0.1946,
+0.7966
+],
+"category": "High Risk",
+"rate_last": 44.74,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Neemuch",
+"lat": 24.6305517,
+"lon": 75.1829,
+"probs": [
+0.0397,
+0.7159,
+0.2444
+],
+"category": "Medium Risk",
+"rate_last": 32.24,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Panna",
+"lat": 24.4498931,
+"lon": 80.1462723,
+"probs": [
+0.0006,
+0.023,
+0.9763
+],
+"category": "High Risk",
+"rate_last": 81.77,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Raisen",
+"lat": 23.2675909,
+"lon": 78.1727134,
+"probs": [
+0.0009,
+0.0114,
+0.9877
+],
+"category": "High Risk",
+"rate_last": 66.24,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Rajgarh",
+"lat": 23.8716707,
+"lon": 76.7744703,
+"probs": [
+0.0008,
+0.0145,
+0.9847
+],
+"category": "High Risk",
+"rate_last": 60.17,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Ratlam",
+"lat": 23.50222,
+"lon": 74.9551534,
+"probs": [
+0.0019,
+0.0117,
+0.9864
+],
+"category": "High Risk",
+"rate_last": 66.44,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Rewa",
+"lat": 24.7560846,
+"lon": 81.3810574,
+"probs": [
+0.0016,
+0.0452,
+0.9533
+],
+"category": "High Risk",
+"rate_last": 61.26,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Agar",
+"lat": 23.8083076,
+"lon": 78.758254,
+"probs": [
+0.0005,
+0.0071,
+0.9924
+],
+"category": "High Risk",
+"rate_last": 73.99,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Satna",
+"lat": 24.6954445,
+"lon": 80.7770348,
+"probs": [
+0.0016,
+0.0411,
+0.9572
+],
+"category": "High Risk",
+"rate_last": 54.63,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Sehore",
+"lat": 23.1150041,
+"lon": 77.0665356,
+"probs": [
+0.0007,
+0.0091,
+0.9903
+],
+"category": "High Risk",
+"rate_last": 67.34,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Seoni",
+"lat": 22.2748109,
+"lon": 79.7202522,
+"probs": [
+0.0012,
+0.036,
+0.9628
+],
+"category": "High Risk",
+"rate_last": 63.16,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Shahdol",
+"lat": 23.3002343,
+"lon": 81.364771,
+"probs": [
+0.0017,
+0.0282,
+0.9701
+],
+"category": "High Risk",
+"rate_last": 51.8,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Shajapur",
+"lat": 23.4171002,
+"lon": 76.6074794,
+"probs": [
+0.0203,
+0.6977,
+0.2819
+],
+"category": "Medium Risk",
+"rate_last": 36.08,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Sheopur",
+"lat": 25.7499267,
+"lon": 76.9212945,
+"probs": [
+0.0411,
+0.2004,
+0.7585
+],
+"category": "High Risk",
+"rate_last": 45.04,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Shivpuri",
+"lat": 25.3741215,
+"lon": 77.8278866,
+"probs": [
+0.0021,
+0.0092,
+0.9886
+],
+"category": "High Risk",
+"rate_last": 63.69,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Sidhi",
+"lat": 24.2112687,
+"lon": 81.7000415,
+"probs": [
+0.6066,
+0.3824,
+0.0111
+],
+"category": "Low Risk",
+"rate_last": 18.91,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Tikamgarh",
+"lat": 24.8552105,
+"lon": 79.0472546,
+"probs": [
+0.0044,
+0.317,
+0.6786
+],
+"category": "High Risk",
+"rate_last": 42.12,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Ujjain",
+"lat": 23.2933285,
+"lon": 75.6263115,
+"probs": [
+0.0004,
+0.0018,
+0.9978
+],
+"category": "High Risk",
+"rate_last": 80.06,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Umaria",
+"lat": 23.6431837,
+"lon": 80.9419078,
+"probs": [
+0.0265,
+0.1749,
+0.7986
+],
+"category": "High Risk",
+"rate_last": 41.86,
+"year_last": 2020
+},
+{
+"state": "MADHYA PRADESH",
+"district": "Vidisha",
+"lat": 23.8463004,
+"lon": 77.8370209,
+"probs": [
+0.0007,
+0.0179,
+0.9814
+],
+"category": "High Risk",
+"rate_last": 71.6,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Ahmednagar",
+"lat": 19.1627725,
+"lon": 74.8580243,
+"probs": [
+0.0011,
+0.012,
+0.9869
+],
+"category": "High Risk",
+"rate_last": 74.33,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Akola",
+"lat": 20.7618122,
+"lon": 77.1921157,
+"probs": [
+0.0012,
+0.0258,
+0.9731
+],
+"category": "High Risk",
+"rate_last": 76.3,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Amravati",
+"lat": 21.1545412,
+"lon": 77.6442962,
+"probs": [
+0.0021,
+0.0405,
+0.9574
+],
+"category": "High Risk",
+"rate_last": 75.94,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Aurangabad",
+"lat": 19.8717769,
+"lon": 75.321076,
+"probs": [
+0.001,
+0.0293,
+0.9697
+],
+"category": "High Risk",
+"rate_last": 61.8,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Bhandara",
+"lat": 21.1225869,
+"lon": 79.794509,
+"probs": [
+0.0253,
+0.4417,
+0.5331
+],
+"category": "High Risk",
+"rate_last": 38.56,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Buldhana",
+"lat": 20.562845,
+"lon": 76.4086986,
+"probs": [
+0.0021,
+0.0672,
+0.9307
+],
+"category": "High Risk",
+"rate_last": 54.74,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Chandrapur",
+"lat": 20.0967555,
+"lon": 79.5045475,
+"probs": [
+0.0027,
+0.0607,
+0.9366
+],
+"category": "High Risk",
+"rate_last": 50.79,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Dhule",
+"lat": 21.1305215,
+"lon": 74.4900614,
+"probs": [
+0.004,
+0.0996,
+0.8963
+],
+"category": "High Risk",
+"rate_last": 50.51,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Gadchiroli",
+"lat": 19.7590704,
+"lon": 80.1622807,
+"probs": [
+0.09,
+0.8516,
+0.0584
+],
+"category": "Medium Risk",
+"rate_last": 25.46,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Gondia",
+"lat": 21.455228,
+"lon": 80.1962729,
+"probs": [
+0.3221,
+0.4405,
+0.2374
+],
+"category": "Medium Risk",
+"rate_last": 21.6,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Hingoli",
+"lat": 19.5431163,
+"lon": 77.1739432,
+"probs": [
+0.0274,
+0.5813,
+0.3913
+],
+"category": "Medium Risk",
+"rate_last": 37.78,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Jalgaon",
+"lat": 20.8428827,
+"lon": 75.5261246,
+"probs": [
+0.0196,
+0.523,
+0.4574
+],
+"category": "Medium Risk",
+"rate_last": 37.08,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Jalna",
+"lat": 19.918833,
+"lon": 75.8708599,
+"probs": [
+0.001,
+0.0375,
+0.9614
+],
+"category": "High Risk",
+"rate_last": 65.52,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Kolhapur",
+"lat": 16.4626695,
+"lon": 74.0894749,
+"probs": [
+0.0607,
+0.6706,
+0.2687
+],
+"category": "Medium Risk",
+"rate_last": 38.59,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Latur",
+"lat": 18.3553347,
+"lon": 76.7548997,
+"probs": [
+0.0367,
+0.5006,
+0.4627
+],
+"category": "Medium Risk",
+"rate_last": 38.51,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Mumbai",
+"lat": 18.9327713,
+"lon": 72.8370823,
+"probs": [
+0.0003,
+0.0142,
+0.9855
+],
+"category": "High Risk",
+"rate_last": 244.28,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Nagpur",
+"lat": 21.1529647,
+"lon": 79.0145059,
+"probs": [
+0.001,
+0.166,
+0.833
+],
+"category": "High Risk",
+"rate_last": 46.63,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Nanded",
+"lat": 19.0942729,
+"lon": 77.4832628,
+"probs": [
+0.0063,
+0.2165,
+0.7772
+],
+"category": "High Risk",
+"rate_last": 44.23,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Nandurbar",
+"lat": 21.5141622,
+"lon": 74.5405513,
+"probs": [
+0.4118,
+0.5727,
+0.0155
+],
+"category": "Medium Risk",
+"rate_last": 19.59,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Nasik",
+"lat": 19.9717777,
+"lon": 73.8167,
+"probs": [
+0.0016,
+0.0776,
+0.9208
+],
+"category": "High Risk",
+"rate_last": 51.31,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Osmanabad",
+"lat": 18.169844,
+"lon": 76.1179632,
+"probs": [
+0.0196,
+0.2941,
+0.6863
+],
+"category": "High Risk",
+"rate_last": 40.99,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Parbhani",
+"lat": 19.2901981,
+"lon": 76.6026443,
+"probs": [
+0.0077,
+0.1624,
+0.8299
+],
+"category": "High Risk",
+"rate_last": 44.15,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Pune",
+"lat": 18.6448627,
+"lon": 73.9224157,
+"probs": [
+0.0078,
+0.0587,
+0.9335
+],
+"category": "High Risk",
+"rate_last": 54.89,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Ratnagiri",
+"lat": 17.2826079,
+"lon": 73.4569787,
+"probs": [
+0.8915,
+0.107,
+0.0015
+],
+"category": "Low Risk",
+"rate_last": 15.18,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Sangli",
+"lat": 17.1726928,
+"lon": 74.5867654,
+"probs": [
+0.0251,
+0.3517,
+0.6232
+],
+"category": "High Risk",
+"rate_last": 44.96,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Satara",
+"lat": 17.6361289,
+"lon": 74.2982781,
+"probs": [
+0.0126,
+0.3605,
+0.6269
+],
+"category": "High Risk",
+"rate_last": 47.19,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Sindhudurg",
+"lat": 16.1357193,
+"lon": 73.6522086,
+"probs": [
+0.6735,
+0.3201,
+0.0064
+],
+"category": "Low Risk",
+"rate_last": 16.41,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Solapur",
+"lat": 17.8499067,
+"lon": 75.2763203,
+"probs": [
+0.0189,
+0.225,
+0.7561
+],
+"category": "High Risk",
+"rate_last": 52.48,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Thane",
+"lat": 19.3653598,
+"lon": 73.3685437,
+"probs": [
+0.0378,
+0.6614,
+0.3008
+],
+"category": "Medium Risk",
+"rate_last": 33.99,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Wardha",
+"lat": 20.8256231,
+"lon": 78.6131455,
+"probs": [
+0.0006,
+0.0127,
+0.9867
+],
+"category": "High Risk",
+"rate_last": 63.91,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Washim",
+"lat": 20.2874178,
+"lon": 77.2369655,
+"probs": [
+0.0068,
+0.0178,
+0.9753
+],
+"category": "High Risk",
+"rate_last": 79.13,
+"year_last": 2020
+},
+{
+"state": "MAHARASHTRA",
+"district": "Yavatmal",
+"lat": 20.0638677,
+"lon": 78.3565663,
+"probs": [
+0.0013,
+0.0424,
+0.9563
+],
+"category": "High Risk",
+"rate_last": 50.14,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Bishnupur",
+"lat": 24.5263926,
+"lon": 93.800487,
+"probs": [
+0.8089,
+0.1896,
+0.0015
+],
+"category": "Low Risk",
+"rate_last": 12.52,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Chandel",
+"lat": 24.1700959,
+"lon": 94.0059673,
+"probs": [
+0.9999,
+0.0001,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Churachandpur",
+"lat": 24.3095833,
+"lon": 93.675022,
+"probs": [
+0.998,
+0.002,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.9,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Imphal East",
+"lat": 24.8326698,
+"lon": 94.0168859,
+"probs": [
+0.6689,
+0.3204,
+0.0107
+],
+"category": "Low Risk",
+"rate_last": 14.25,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Imphal West",
+"lat": 24.7590802,
+"lon": 93.8617365,
+"probs": [
+0.0637,
+0.8486,
+0.0877
+],
+"category": "Medium Risk",
+"rate_last": 28.3,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Tamenglong",
+"lat": 25.0648711,
+"lon": 93.5465432,
+"probs": [
+0.9999,
+0.0001,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Thoubal",
+"lat": 24.6203931,
+"lon": 94.0104782,
+"probs": [
+0.8251,
+0.1602,
+0.0147
+],
+"category": "Low Risk",
+"rate_last": 11.55,
+"year_last": 2020
+},
+{
+"state": "MANIPUR",
+"district": "Ukhrul",
+"lat": 25.3121261,
+"lon": 94.4754982,
+"probs": [
+0.9991,
+0.0009,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "MEGHALAYA",
+"district": "Garo Hills East",
+"lat": 25.5,
+"lon": 90.5,
+"probs": [
+0.9737,
+0.0263,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 6.5,
+"year_last": 2020
+},
+{
+"state": "MEGHALAYA",
+"district": "Khasi Hills East",
+"lat": 25.5649963,
+"lon": 91.8841484,
+"probs": [
+0.2748,
+0.6685,
+0.0566
+],
+"category": "Medium Risk",
+"rate_last": 23.22,
+"year_last": 2020
+},
+{
+"state": "MEGHALAYA",
+"district": "Jaintia Hills East",
+"lat": 25.3440308,
+"lon": 92.4735414,
+"probs": [
+0.296,
+0.6049,
+0.0991
+],
+"category": "Medium Risk",
+"rate_last": 26.14,
+"year_last": 2020
+},
+{
+"state": "MEGHALAYA",
+"district": "Garo Hills North",
+"lat": 25.8619841,
+"lon": 90.7017705,
+"probs": [
+0.1894,
+0.4934,
+0.3172
+],
+"category": "Medium Risk",
+"rate_last": 32.67,
+"year_last": 2020
+},
+{
+"state": "MEGHALAYA",
+"district": "Garo Hills West",
+"lat": 25.5201097,
+"lon": 90.2187809,
+"probs": [
+0.9117,
+0.088,
+0.0003
+],
+"category": "Low Risk",
+"rate_last": 12.16,
+"year_last": 2020
+},
+{
+"state": "MEGHALAYA",
+"district": "Khasi Hills West",
+"lat": 25.5399654,
+"lon": 91.4721652,
+"probs": [
+0.9626,
+0.0374,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 11.67,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Aizawl",
+"lat": 23.8608788,
+"lon": 92.864694,
+"probs": [
+0.2505,
+0.5285,
+0.221
+],
+"category": "Medium Risk",
+"rate_last": 23.3,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Champhai",
+"lat": 23.5443743,
+"lon": 93.3479506,
+"probs": [
+0.6706,
+0.1757,
+0.1536
+],
+"category": "Low Risk",
+"rate_last": 5.7,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Kolasib",
+"lat": 24.1905469,
+"lon": 92.7136595,
+"probs": [
+0.2572,
+0.4791,
+0.2637
+],
+"category": "Medium Risk",
+"rate_last": 25.48,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Lawngtlai",
+"lat": 22.3913377,
+"lon": 92.7397189,
+"probs": [
+0.6958,
+0.2569,
+0.0473
+],
+"category": "Low Risk",
+"rate_last": 2.87,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Lunglei",
+"lat": 22.9519972,
+"lon": 92.6336207,
+"probs": [
+0.7587,
+0.083,
+0.1583
+],
+"category": "Low Risk",
+"rate_last": 4.56,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Mamit",
+"lat": 23.7564387,
+"lon": 92.4515374,
+"probs": [
+0.1247,
+0.6564,
+0.2189
+],
+"category": "Medium Risk",
+"rate_last": 33.7,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Saiha",
+"lat": 22.2876724,
+"lon": 93.01336,
+"probs": [
+0.7806,
+0.079,
+0.1403
+],
+"category": "Low Risk",
+"rate_last": 3.35,
+"year_last": 2020
+},
+{
+"state": "MIZORAM",
+"district": "Serchhip",
+"lat": 23.3052514,
+"lon": 92.8455124,
+"probs": [
+0.6767,
+0.2599,
+0.0634
+],
+"category": "Low Risk",
+"rate_last": 3.78,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Dimapur",
+"lat": 25.9041378,
+"lon": 93.7177609,
+"probs": [
+0.9667,
+0.0333,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 9.13,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Kohima",
+"lat": 25.7169804,
+"lon": 94.0982194,
+"probs": [
+0.9991,
+0.0009,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Mokokchung",
+"lat": 26.4795861,
+"lon": 94.5105275,
+"probs": [
+0.9886,
+0.011,
+0.0005
+],
+"category": "Low Risk",
+"rate_last": 1.8,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Mon",
+"lat": 26.666667,
+"lon": 95.0,
+"probs": [
+0.998,
+0.002,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 1.64,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Phek",
+"lat": 25.6700924,
+"lon": 94.3843925,
+"probs": [
+0.9993,
+0.0007,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 1.41,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Tuensang",
+"lat": 26.2342107,
+"lon": 94.741553,
+"probs": [
+0.9445,
+0.0555,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.51,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Wokha",
+"lat": 26.242251,
+"lon": 94.1921153,
+"probs": [
+0.9999,
+0.0001,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "NAGALAND",
+"district": "Zunheboto",
+"lat": 26.0123803,
+"lon": 94.5123719,
+"probs": [
+0.9728,
+0.0272,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 2.67,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Bolangir",
+"lat": 20.7502257,
+"lon": 83.2499464,
+"probs": [
+0.0012,
+0.0247,
+0.9741
+],
+"category": "High Risk",
+"rate_last": 133.29,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Cuttack",
+"lat": 20.3700655,
+"lon": 85.4697256,
+"probs": [
+0.0204,
+0.1915,
+0.7881
+],
+"category": "High Risk",
+"rate_last": 52.06,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Dhenkanal",
+"lat": 20.8351494,
+"lon": 85.6022305,
+"probs": [
+0.0001,
+0.0162,
+0.9837
+],
+"category": "High Risk",
+"rate_last": 157.02,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Ganjam",
+"lat": 19.6090068,
+"lon": 84.7080633,
+"probs": [
+0.0189,
+0.3055,
+0.6756
+],
+"category": "High Risk",
+"rate_last": 57.39,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Kalahandi",
+"lat": 19.8265757,
+"lon": 83.0408702,
+"probs": [
+0.0004,
+0.12,
+0.8796
+],
+"category": "High Risk",
+"rate_last": 111.38,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Kandhamal",
+"lat": 20.1306939,
+"lon": 84.0790476,
+"probs": [
+0.0002,
+0.0015,
+0.9984
+],
+"category": "High Risk",
+"rate_last": 91.27,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Kendrapara",
+"lat": 20.5475164,
+"lon": 86.5296168,
+"probs": [
+0.0016,
+0.0389,
+0.9595
+],
+"category": "High Risk",
+"rate_last": 196.32,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Keonjhar",
+"lat": 21.5,
+"lon": 85.5,
+"probs": [
+0.0008,
+0.0746,
+0.9247
+],
+"category": "High Risk",
+"rate_last": 85.76,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Koraput",
+"lat": 18.7232023,
+"lon": 82.6100596,
+"probs": [
+0.0012,
+0.0157,
+0.9831
+],
+"category": "High Risk",
+"rate_last": 94.93,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Mayurbhanj",
+"lat": 21.9156338,
+"lon": 86.3961824,
+"probs": [
+0.0006,
+0.0094,
+0.99
+],
+"category": "High Risk",
+"rate_last": 115.61,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Puri",
+"lat": 19.8343066,
+"lon": 85.6853295,
+"probs": [
+0.0273,
+0.0711,
+0.9016
+],
+"category": "High Risk",
+"rate_last": 195.32,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Sambalpur",
+"lat": 21.5570606,
+"lon": 84.1528515,
+"probs": [
+0.0106,
+0.0276,
+0.9617
+],
+"category": "High Risk",
+"rate_last": 152.23,
+"year_last": 2020
+},
+{
+"state": "ODISHA",
+"district": "Sundargarh",
+"lat": 22.0605153,
+"lon": 83.9359154,
+"probs": [
+0.0531,
+0.645,
+0.3019
+],
+"category": "Medium Risk",
+"rate_last": 42.9,
+"year_last": 2020
+},
+{
+"state": "PUDUCHERRY",
+"district": "Karaikal",
+"lat": 10.9156489,
+"lon": 79.8069488,
+"probs": [
+0.8069,
+0.1581,
+0.0349
+],
+"category": "Low Risk",
+"rate_last": 0.0,
+"year_last": 2020
+},
+{
+"state": "PUDUCHERRY",
+"district": "Puducherry",
+"lat": 11.9220116,
+"lon": 79.7951365,
+"probs": [
+0.8604,
+0.1145,
+0.0251
+],
+"category": "Low Risk",
+"rate_last": 12.03,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Amritsar",
+"lat": 31.7685759,
+"lon": 74.8315603,
+"probs": [
+0.2498,
+0.6643,
+0.086
+],
+"category": "Medium Risk",
+"rate_last": 25.39,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Bathinda",
+"lat": 30.1794814,
+"lon": 75.0471098,
+"probs": [
+0.131,
+0.592,
+0.277
+],
+"category": "Medium Risk",
+"rate_last": 29.07,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Faridkot",
+"lat": 30.6014507,
+"lon": 74.7950176,
+"probs": [
+0.0877,
+0.7427,
+0.1696
+],
+"category": "Medium Risk",
+"rate_last": 31.75,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Fatehgarh Sahib",
+"lat": 30.6634042,
+"lon": 76.3803,
+"probs": [
+0.0611,
+0.521,
+0.4179
+],
+"category": "Medium Risk",
+"rate_last": 36.3,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Ferozepur",
+"lat": 30.8978718,
+"lon": 75.8161212,
+"probs": [
+0.9351,
+0.0648,
+0.0002
+],
+"category": "Low Risk",
+"rate_last": 11.47,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Gurdaspur",
+"lat": 31.9037264,
+"lon": 75.2275587,
+"probs": [
+0.9818,
+0.0181,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 11.2,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Hoshiarpur",
+"lat": 31.6092942,
+"lon": 75.8459754,
+"probs": [
+0.094,
+0.8598,
+0.0462
+],
+"category": "Medium Risk",
+"rate_last": 27.95,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Cp Jalandhar",
+"lat": 31.3323762,
+"lon": 75.576889,
+"probs": [
+0.052,
+0.4082,
+0.5398
+],
+"category": "High Risk",
+"rate_last": 33.06,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Kapurthala",
+"lat": 31.3856476,
+"lon": 75.3053304,
+"probs": [
+0.1175,
+0.4907,
+0.3919
+],
+"category": "Medium Risk",
+"rate_last": 35.5,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Cp Ludhiana",
+"lat": 30.8810589,
+"lon": 75.879904,
+"probs": [
+0.0958,
+0.7041,
+0.2001
+],
+"category": "Medium Risk",
+"rate_last": 27.3,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Mansa",
+"lat": 29.8764133,
+"lon": 75.4889564,
+"probs": [
+0.2543,
+0.5264,
+0.2194
+],
+"category": "Medium Risk",
+"rate_last": 25.44,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Moga",
+"lat": 30.7877554,
+"lon": 75.159359,
+"probs": [
+0.5958,
+0.3738,
+0.0305
+],
+"category": "Low Risk",
+"rate_last": 16.4,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Muktsar",
+"lat": 30.4655896,
+"lon": 74.5209526,
+"probs": [
+0.086,
+0.6745,
+0.2395
+],
+"category": "Medium Risk",
+"rate_last": 34.95,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Patiala",
+"lat": 30.2092778,
+"lon": 76.3397231,
+"probs": [
+0.0636,
+0.687,
+0.2494
+],
+"category": "Medium Risk",
+"rate_last": 30.9,
+"year_last": 2020
+},
+{
+"state": "PUNJAB",
+"district": "Sangrur",
+"lat": 30.135717,
+"lon": 75.8533326,
+"probs": [
+0.3045,
+0.6215,
+0.074
+],
+"category": "Medium Risk",
+"rate_last": 27.72,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Ajmer",
+"lat": 26.3318872,
+"lon": 74.7169752,
+"probs": [
+0.0004,
+0.0073,
+0.9923
+],
+"category": "High Risk",
+"rate_last": 170.76,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Alwar",
+"lat": 27.4140049,
+"lon": 76.6170387,
+"probs": [
+0.0105,
+0.0068,
+0.9827
+],
+"category": "High Risk",
+"rate_last": 83.15,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Banswara",
+"lat": 23.4915047,
+"lon": 74.3502172,
+"probs": [
+0.0012,
+0.0267,
+0.9721
+],
+"category": "High Risk",
+"rate_last": 69.64,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Baran",
+"lat": 24.9208165,
+"lon": 76.6821985,
+"probs": [
+0.0004,
+0.0068,
+0.9927
+],
+"category": "High Risk",
+"rate_last": 180.67,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Barmer",
+"lat": 25.5814853,
+"lon": 71.1924922,
+"probs": [
+0.0005,
+0.0124,
+0.9871
+],
+"category": "High Risk",
+"rate_last": 121.41,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Bharatpur",
+"lat": 27.0246959,
+"lon": 77.2920116,
+"probs": [
+0.0008,
+0.0138,
+0.9854
+],
+"category": "High Risk",
+"rate_last": 133.41,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Bhilwara",
+"lat": 25.470994,
+"lon": 74.6961316,
+"probs": [
+0.0005,
+0.0077,
+0.9918
+],
+"category": "High Risk",
+"rate_last": 133.52,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Bikaner",
+"lat": 28.1161617,
+"lon": 73.110567,
+"probs": [
+0.0005,
+0.0053,
+0.9942
+],
+"category": "High Risk",
+"rate_last": 114.69,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Bundi",
+"lat": 25.4367659,
+"lon": 75.7361471,
+"probs": [
+0.0004,
+0.0081,
+0.9915
+],
+"category": "High Risk",
+"rate_last": 156.84,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Chittorgarh",
+"lat": 24.7171578,
+"lon": 74.4718129,
+"probs": [
+0.0005,
+0.0053,
+0.9942
+],
+"category": "High Risk",
+"rate_last": 108.19,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Churu",
+"lat": 28.2047781,
+"lon": 74.6912996,
+"probs": [
+0.0012,
+0.0354,
+0.9634
+],
+"category": "High Risk",
+"rate_last": 75.42,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Dausa",
+"lat": 26.8048659,
+"lon": 76.4437457,
+"probs": [
+0.0014,
+0.0309,
+0.9677
+],
+"category": "High Risk",
+"rate_last": 80.66,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Dholpur",
+"lat": 26.7010642,
+"lon": 77.896749,
+"probs": [
+0.0006,
+0.0077,
+0.9917
+],
+"category": "High Risk",
+"rate_last": 148.49,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Dungarpur",
+"lat": 23.6723053,
+"lon": 73.8166419,
+"probs": [
+0.0011,
+0.0215,
+0.9774
+],
+"category": "High Risk",
+"rate_last": 93.6,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Ganganagar",
+"lat": 29.5,
+"lon": 74.0,
+"probs": [
+0.0005,
+0.0067,
+0.9928
+],
+"category": "High Risk",
+"rate_last": 160.9,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Hanumangarh",
+"lat": 29.3659533,
+"lon": 74.298429,
+"probs": [
+0.0041,
+0.0058,
+0.9901
+],
+"category": "High Risk",
+"rate_last": 140.26,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Jaipur",
+"lat": 26.9784335,
+"lon": 75.7122089,
+"probs": [
+0.0705,
+0.7841,
+0.1455
+],
+"category": "Medium Risk",
+"rate_last": 27.23,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Jaisalmer",
+"lat": 27.0264162,
+"lon": 70.777512,
+"probs": [
+0.0071,
+0.1072,
+0.8857
+],
+"category": "High Risk",
+"rate_last": 106.05,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Jalore",
+"lat": 25.2093482,
+"lon": 72.3178889,
+"probs": [
+0.0006,
+0.0094,
+0.99
+],
+"category": "High Risk",
+"rate_last": 84.1,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Jhalawar",
+"lat": 24.3132368,
+"lon": 76.5221078,
+"probs": [
+0.0004,
+0.0236,
+0.976
+],
+"category": "High Risk",
+"rate_last": 198.23,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Jhunjhunu",
+"lat": 28.0798944,
+"lon": 75.5424211,
+"probs": [
+0.0012,
+0.0363,
+0.9625
+],
+"category": "High Risk",
+"rate_last": 79.66,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Jodhpur",
+"lat": 26.410532,
+"lon": 72.9646645,
+"probs": [
+0.0049,
+0.0818,
+0.9133
+],
+"category": "High Risk",
+"rate_last": 48.16,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Karauli",
+"lat": 26.5158329,
+"lon": 77.0565965,
+"probs": [
+0.001,
+0.0098,
+0.9891
+],
+"category": "High Risk",
+"rate_last": 101.49,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Kota",
+"lat": 25.196683,
+"lon": 76.0009687,
+"probs": [
+0.0014,
+0.0072,
+0.9914
+],
+"category": "High Risk",
+"rate_last": 171.84,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Nagaur",
+"lat": 26.9873443,
+"lon": 73.7389011,
+"probs": [
+0.0111,
+0.0465,
+0.9424
+],
+"category": "High Risk",
+"rate_last": 76.07,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Pali",
+"lat": 25.4552211,
+"lon": 73.419389,
+"probs": [
+0.0004,
+0.0067,
+0.9928
+],
+"category": "High Risk",
+"rate_last": 135.12,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Rajsamand",
+"lat": 25.2892459,
+"lon": 73.8241077,
+"probs": [
+0.0005,
+0.0078,
+0.9918
+],
+"category": "High Risk",
+"rate_last": 129.06,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Sawai Madhopur",
+"lat": 26.2290186,
+"lon": 76.3043561,
+"probs": [
+0.0004,
+0.017,
+0.9827
+],
+"category": "High Risk",
+"rate_last": 129.15,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Sikar",
+"lat": 27.6624156,
+"lon": 75.0279971,
+"probs": [
+0.0012,
+0.0496,
+0.9492
+],
+"category": "High Risk",
+"rate_last": 88.88,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Sirohi",
+"lat": 24.8114047,
+"lon": 72.8300257,
+"probs": [
+0.0005,
+0.007,
+0.9925
+],
+"category": "High Risk",
+"rate_last": 134.09,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Tonk",
+"lat": 26.1223198,
+"lon": 75.6632235,
+"probs": [
+0.0005,
+0.0069,
+0.9926
+],
+"category": "High Risk",
+"rate_last": 106.79,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Udaipur",
+"lat": 24.453502,
+"lon": 73.4070437,
+"probs": [
+0.0006,
+0.009,
+0.9904
+],
+"category": "High Risk",
+"rate_last": 93.5,
+"year_last": 2020
+},
+{
+"state": "DELHI",
+"district": "East",
+"lat": 27.3338349,
+"lon": 88.614658,
+"probs": [
+0.0005,
+0.0095,
+0.99
+],
+"category": "High Risk",
+"rate_last": 543.15,
+"year_last": 2020
+},
+{
+"state": "DELHI",
+"district": "South",
+"lat": 27.333333,
+"lon": 88.416667,
+"probs": [
+0.0005,
+0.0081,
+0.9914
+],
+"category": "High Risk",
+"rate_last": 1047.66,
+"year_last": 2020
+},
+{
+"state": "DELHI",
+"district": "West",
+"lat": 27.9820852,
+"lon": 88.6848163,
+"probs": [
+0.0043,
+0.0093,
+0.9864
+],
+"category": "High Risk",
+"rate_last": 1474.45,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Chennai",
+"lat": 13.0439027,
+"lon": 80.2210775,
+"probs": [
+0.8996,
+0.0978,
+0.0026
+],
+"category": "Low Risk",
+"rate_last": 8.24,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Coimbatore",
+"lat": 10.8124445,
+"lon": 77.0796084,
+"probs": [
+0.9002,
+0.0998,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 2.62,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Cuddalore",
+"lat": 11.5202071,
+"lon": 79.3396356,
+"probs": [
+0.8762,
+0.1237,
+0.0001
+],
+"category": "Low Risk",
+"rate_last": 13.93,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Dharmapuri",
+"lat": 12.1456131,
+"lon": 78.1132217,
+"probs": [
+0.9781,
+0.0219,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 2.97,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Dindigul",
+"lat": 10.4257161,
+"lon": 77.8154728,
+"probs": [
+0.9667,
+0.0233,
+0.01
+],
+"category": "Low Risk",
+"rate_last": 7.75,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Erode",
+"lat": 11.4905282,
+"lon": 77.3505274,
+"probs": [
+0.9852,
+0.0148,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 4.56,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Kanchipuram",
+"lat": 12.9647163,
+"lon": 79.9839686,
+"probs": [
+0.9681,
+0.0319,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 0.92,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Kanyakumari",
+"lat": 8.25,
+"lon": 77.25,
+"probs": [
+0.8075,
+0.1924,
+0.0001
+],
+"category": "Low Risk",
+"rate_last": 6.28,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Madurai",
+"lat": 9.9369266,
+"lon": 78.007823,
+"probs": [
+0.7981,
+0.1863,
+0.0155
+],
+"category": "Low Risk",
+"rate_last": 16.39,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Pudukottai",
+"lat": 8.7425499,
+"lon": 78.0455045,
+"probs": [
+0.9191,
+0.0809,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 12.65,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Ramnathapuram",
+"lat": 9.5,
+"lon": 78.5,
+"probs": [
+0.9101,
+0.0897,
+0.0003
+],
+"category": "Low Risk",
+"rate_last": 10.43,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Salem",
+"lat": 11.6469616,
+"lon": 78.2106958,
+"probs": [
+0.8153,
+0.172,
+0.0127
+],
+"category": "Low Risk",
+"rate_last": 9.57,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Sivagangai",
+"lat": 9.9650599,
+"lon": 78.7204283,
+"probs": [
+0.8216,
+0.1777,
+0.0007
+],
+"category": "Low Risk",
+"rate_last": 14.45,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Thanjavur",
+"lat": 10.659037,
+"lon": 79.2014278,
+"probs": [
+0.9062,
+0.0938,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 10.99,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Nilgiris",
+"lat": 11.4449997,
+"lon": 76.69752,
+"probs": [
+0.9672,
+0.0328,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 5.47,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Thiruvallur",
+"lat": 13.2537619,
+"lon": 80.0562572,
+"probs": [
+0.9922,
+0.0078,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 2.28,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Thiruvarur",
+"lat": 10.6878621,
+"lon": 79.4979437,
+"probs": [
+0.5125,
+0.4795,
+0.008
+],
+"category": "Low Risk",
+"rate_last": 18.01,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Thoothukudi",
+"lat": 8.8457035,
+"lon": 77.9938178,
+"probs": [
+0.7853,
+0.2032,
+0.0115
+],
+"category": "Low Risk",
+"rate_last": 10.06,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Thiruvannamalai",
+"lat": 12.2531954,
+"lon": 79.4135289,
+"probs": [
+0.9882,
+0.0118,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 6.15,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Vellore",
+"lat": 12.9021849,
+"lon": 79.061104,
+"probs": [
+0.99,
+0.01,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 2.02,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Villupuram",
+"lat": 11.9318786,
+"lon": 79.4829263,
+"probs": [
+0.8835,
+0.111,
+0.0055
+],
+"category": "Low Risk",
+"rate_last": 9.26,
+"year_last": 2020
+},
+{
+"state": "TAMIL NADU",
+"district": "Virudhunagar",
+"lat": 9.4926289,
+"lon": 77.8631831,
+"probs": [
+0.7931,
+0.1877,
+0.0192
+],
+"category": "Low Risk",
+"rate_last": 5.45,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Almora",
+"lat": 29.702651,
+"lon": 79.4326318,
+"probs": [
+0.9821,
+0.0179,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 4.45,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Bageshwar",
+"lat": 30.0087902,
+"lon": 79.9280183,
+"probs": [
+0.3876,
+0.4912,
+0.1212
+],
+"category": "Medium Risk",
+"rate_last": 34.36,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Chamoli",
+"lat": 30.4985956,
+"lon": 79.6190537,
+"probs": [
+0.9909,
+0.0091,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 7.5,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Champawat",
+"lat": 29.235032,
+"lon": 80.1023068,
+"probs": [
+0.9681,
+0.0317,
+0.0002
+],
+"category": "Low Risk",
+"rate_last": 12.34,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Dehradun",
+"lat": 30.4998157,
+"lon": 77.8625457,
+"probs": [
+0.0013,
+0.0258,
+0.9729
+],
+"category": "High Risk",
+"rate_last": 61.74,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Haridwar",
+"lat": 29.9123514,
+"lon": 78.0087178,
+"probs": [
+0.001,
+0.0394,
+0.9596
+],
+"category": "High Risk",
+"rate_last": 77.63,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Nainital",
+"lat": 29.294995,
+"lon": 79.4162511,
+"probs": [
+0.0116,
+0.1867,
+0.8017
+],
+"category": "High Risk",
+"rate_last": 78.04,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Pithoragarh",
+"lat": 30.1264975,
+"lon": 80.4816989,
+"probs": [
+0.7735,
+0.214,
+0.0126
+],
+"category": "Low Risk",
+"rate_last": 17.9,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Rudra Prayag",
+"lat": null,
+"lon": null,
+"probs": [
+0.8555,
+0.1445,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 11.68,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Tehri Garhwal",
+"lat": 30.4658181,
+"lon": 78.4837349,
+"probs": [
+0.885,
+0.1128,
+0.0022
+],
+"category": "Low Risk",
+"rate_last": 7.75,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Udhamsingh Nagar",
+"lat": null,
+"lon": null,
+"probs": [
+0.0003,
+0.0276,
+0.9721
+],
+"category": "High Risk",
+"rate_last": 111.07,
+"year_last": 2020
+},
+{
+"state": "UTTARAKHAND",
+"district": "Uttarkashi",
+"lat": 30.9635733,
+"lon": 78.6362521,
+"probs": [
+0.3991,
+0.5797,
+0.0212
+],
+"category": "Medium Risk",
+"rate_last": 20.98,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Agra",
+"lat": 27.0755504,
+"lon": 77.8753832,
+"probs": [
+0.0015,
+0.1088,
+0.8897
+],
+"category": "High Risk",
+"rate_last": 46.95,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Aligarh",
+"lat": 27.8761073,
+"lon": 78.1358153,
+"probs": [
+0.001,
+0.0243,
+0.9747
+],
+"category": "High Risk",
+"rate_last": 98.93,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Ambedkar Nagar",
+"lat": 26.4045941,
+"lon": 82.6065154,
+"probs": [
+0.0302,
+0.5152,
+0.4546
+],
+"category": "Medium Risk",
+"rate_last": 38.73,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Auraiya",
+"lat": 26.6558215,
+"lon": 79.5160757,
+"probs": [
+0.0011,
+0.0649,
+0.934
+],
+"category": "High Risk",
+"rate_last": 70.37,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Azamgarh",
+"lat": 26.023639,
+"lon": 83.0293105,
+"probs": [
+0.3234,
+0.6332,
+0.0434
+],
+"category": "Medium Risk",
+"rate_last": 25.58,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Baghpat",
+"lat": 29.0374779,
+"lon": 77.3062737,
+"probs": [
+0.0079,
+0.04,
+0.9521
+],
+"category": "High Risk",
+"rate_last": 63.68,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Bahraich",
+"lat": 27.7343823,
+"lon": 81.47654,
+"probs": [
+0.1309,
+0.4637,
+0.4054
+],
+"category": "Medium Risk",
+"rate_last": 33.1,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Ballia",
+"lat": 25.8749595,
+"lon": 84.1210329,
+"probs": [
+0.7397,
+0.2404,
+0.0199
+],
+"category": "Low Risk",
+"rate_last": 15.06,
+"year_last": 2020
+},
+{
+"state": "CHATTISGARH",
+"district": "Balrampur",
+"lat": 27.4476988,
+"lon": 82.3956245,
+"probs": [
+0.0295,
+0.2531,
+0.7175
+],
+"category": "High Risk",
+"rate_last": 54.76,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Banda",
+"lat": 25.4438537,
+"lon": 80.5595237,
+"probs": [
+0.0331,
+0.2892,
+0.6777
+],
+"category": "High Risk",
+"rate_last": 50.37,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Barabanki",
+"lat": 26.9421406,
+"lon": 81.3856087,
+"probs": [
+0.207,
+0.4356,
+0.3573
+],
+"category": "Medium Risk",
+"rate_last": 28.25,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Bareilly",
+"lat": 28.4582345,
+"lon": 79.4047452,
+"probs": [
+0.0007,
+0.0171,
+0.9822
+],
+"category": "High Risk",
+"rate_last": 94.33,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Basti",
+"lat": 26.8387083,
+"lon": 82.5350919,
+"probs": [
+0.507,
+0.432,
+0.061
+],
+"category": "Low Risk",
+"rate_last": 14.77,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Bijnor",
+"lat": 29.4074203,
+"lon": 78.4821406,
+"probs": [
+0.0262,
+0.8295,
+0.1442
+],
+"category": "Medium Risk",
+"rate_last": 30.68,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Badaun",
+"lat": 28.0649367,
+"lon": 79.043832,
+"probs": [
+0.0353,
+0.6766,
+0.2882
+],
+"category": "Medium Risk",
+"rate_last": 37.57,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Chandoli",
+"lat": null,
+"lon": null,
+"probs": [
+0.3111,
+0.5586,
+0.1303
+],
+"category": "Medium Risk",
+"rate_last": 20.94,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Chitrakoot",
+"lat": 25.217139,
+"lon": 81.1045927,
+"probs": [
+0.0301,
+0.2509,
+0.719
+],
+"category": "High Risk",
+"rate_last": 43.13,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Deoria",
+"lat": 26.4239911,
+"lon": 83.7638578,
+"probs": [
+0.8705,
+0.1295,
+0.0
+],
+"category": "Low Risk",
+"rate_last": 4.57,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Etah",
+"lat": 27.5550357,
+"lon": 78.5992221,
+"probs": [
+0.1211,
+0.7362,
+0.1427
+],
+"category": "Medium Risk",
+"rate_last": 27.01,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Etawah",
+"lat": 26.7155629,
+"lon": 79.0917098,
+"probs": [
+0.0454,
+0.4168,
+0.5378
+],
+"category": "High Risk",
+"rate_last": 39.31,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Ayodhya",
+"lat": 26.6382763,
+"lon": 82.0585034,
+"probs": [
+0.0298,
+0.4,
+0.5702
+],
+"category": "High Risk",
+"rate_last": 45.08,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Fatehpur",
+"lat": 25.8348023,
+"lon": 80.9154547,
+"probs": [
+0.0057,
+0.2889,
+0.7054
+],
+"category": "High Risk",
+"rate_last": 47.58,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Firozabad",
+"lat": 27.1941954,
+"lon": 78.4604956,
+"probs": [
+0.0067,
+0.0959,
+0.8975
+],
+"category": "High Risk",
+"rate_last": 83.45,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Gautambudh Nagar",
+"lat": null,
+"lon": null,
+"probs": [
+0.0009,
+0.0119,
+0.9872
+],
+"category": "High Risk",
+"rate_last": 123.45,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Ghaziabad",
+"lat": 28.7749966,
+"lon": 77.4586967,
+"probs": [
+0.1611,
+0.5999,
+0.239
+],
+"category": "Medium Risk",
+"rate_last": 30.69,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Ghazipur",
+"lat": 25.6034863,
+"lon": 83.5075888,
+"probs": [
+0.1767,
+0.6718,
+0.1515
+],
+"category": "Medium Risk",
+"rate_last": 35.86,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Gonda",
+"lat": 27.1103723,
+"lon": 81.9238906,
+"probs": [
+0.5137,
+0.4606,
+0.0257
+],
+"category": "Low Risk",
+"rate_last": 19.78,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Gorakhpur",
+"lat": 26.6677977,
+"lon": 83.3642334,
+"probs": [
+0.15,
+0.4361,
+0.414
+],
+"category": "Medium Risk",
+"rate_last": 31.96,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Hamirpur",
+"lat": 25.75,
+"lon": 80.0,
+"probs": [
+0.0626,
+0.1609,
+0.7765
+],
+"category": "High Risk",
+"rate_last": 44.17,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Hardoi",
+"lat": 27.3369978,
+"lon": 80.0998232,
+"probs": [
+0.0726,
+0.3647,
+0.5627
+],
+"category": "High Risk",
+"rate_last": 39.28,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Hathras",
+"lat": 27.5724324,
+"lon": 78.1116209,
+"probs": [
+0.0112,
+0.0523,
+0.9365
+],
+"category": "High Risk",
+"rate_last": 70.17,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Jaunpur",
+"lat": 25.7967065,
+"lon": 82.4888992,
+"probs": [
+0.5196,
+0.3936,
+0.0869
+],
+"category": "Low Risk",
+"rate_last": 19.65,
+"year_last": 2020
+},
+{
+"state": "HARYANA",
+"district": "Hansi",
+"lat": 25.529855,
+"lon": 78.6527802,
+"probs": [
+0.0218,
+0.0698,
+0.9084
+],
+"category": "High Risk",
+"rate_last": 85.09,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Kannauj",
+"lat": 26.9986675,
+"lon": 79.6927946,
+"probs": [
+0.0107,
+0.0485,
+0.9408
+],
+"category": "High Risk",
+"rate_last": 64.37,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Kanpur Dehat",
+"lat": 26.4585639,
+"lon": 79.8548052,
+"probs": [
+0.0236,
+0.0975,
+0.8789
+],
+"category": "High Risk",
+"rate_last": 90.13,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Kanpur Nagar",
+"lat": 26.4410107,
+"lon": 80.2652803,
+"probs": [
+0.0066,
+0.0349,
+0.9585
+],
+"category": "High Risk",
+"rate_last": 68.41,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Kaushambi",
+"lat": 25.5342456,
+"lon": 81.4493567,
+"probs": [
+0.0107,
+0.157,
+0.8324
+],
+"category": "High Risk",
+"rate_last": 51.73,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Khiri",
+"lat": null,
+"lon": null,
+"probs": [
+0.0409,
+0.1158,
+0.8433
+],
+"category": "High Risk",
+"rate_last": 66.9,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Kushi Nagar",
+"lat": null,
+"lon": null,
+"probs": [
+0.2874,
+0.6771,
+0.0355
+],
+"category": "Medium Risk",
+"rate_last": 29.94,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Lalitpur",
+"lat": 24.6999688,
+"lon": 78.51862,
+"probs": [
+0.7471,
+0.2508,
+0.0021
+],
+"category": "Low Risk",
+"rate_last": 15.27,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Lucknow",
+"lat": 26.8312463,
+"lon": 80.9174154,
+"probs": [
+0.0006,
+0.0406,
+0.9588
+],
+"category": "High Risk",
+"rate_last": 128.94,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Mahoba",
+"lat": 25.3615938,
+"lon": 79.706011,
+"probs": [
+0.0288,
+0.2963,
+0.6749
+],
+"category": "High Risk",
+"rate_last": 44.71,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Maharajganj",
+"lat": 27.1424107,
+"lon": 83.5390118,
+"probs": [
+0.801,
+0.1954,
+0.0035
+],
+"category": "Low Risk",
+"rate_last": 16.01,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Mainpuri",
+"lat": 27.2093072,
+"lon": 79.0625369,
+"probs": [
+0.009,
+0.1112,
+0.8798
+],
+"category": "High Risk",
+"rate_last": 61.89,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Mathura",
+"lat": 27.633333,
+"lon": 77.583333,
+"probs": [
+0.0011,
+0.0358,
+0.9631
+],
+"category": "High Risk",
+"rate_last": 100.0,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Mau",
+"lat": 26.0390905,
+"lon": 83.4985846,
+"probs": [
+0.122,
+0.6601,
+0.2179
+],
+"category": "Medium Risk",
+"rate_last": 27.7,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Meerut",
+"lat": 29.0018557,
+"lon": 77.7679671,
+"probs": [
+0.0102,
+0.1293,
+0.8605
+],
+"category": "High Risk",
+"rate_last": 44.99,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Mirzapur",
+"lat": 24.9316896,
+"lon": 82.6280163,
+"probs": [
+0.3975,
+0.5239,
+0.0785
+],
+"category": "Medium Risk",
+"rate_last": 21.08,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Moradabad",
+"lat": 28.8796553,
+"lon": 78.8095335,
+"probs": [
+0.0121,
+0.0575,
+0.9304
+],
+"category": "High Risk",
+"rate_last": 53.07,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Muzaffarnagar",
+"lat": 29.4496979,
+"lon": 77.7429333,
+"probs": [
+0.188,
+0.7439,
+0.0681
+],
+"category": "Medium Risk",
+"rate_last": 23.1,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Pilibhit",
+"lat": 28.4947158,
+"lon": 80.1076122,
+"probs": [
+0.0011,
+0.0575,
+0.9414
+],
+"category": "High Risk",
+"rate_last": 74.14,
+"year_last": 2020
+},
+{
+"state": "RAJASTHAN",
+"district": "Pratapgarh",
+"lat": 25.75,
+"lon": 81.75,
+"probs": [
+0.0009,
+0.0148,
+0.9843
+],
+"category": "High Risk",
+"rate_last": 105.61,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Rampur",
+"lat": 28.7934728,
+"lon": 79.1845806,
+"probs": [
+0.2515,
+0.4996,
+0.2489
+],
+"category": "Medium Risk",
+"rate_last": 20.67,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Saharanpur",
+"lat": 29.9856799,
+"lon": 77.5040646,
+"probs": [
+0.0039,
+0.1331,
+0.863
+],
+"category": "High Risk",
+"rate_last": 47.41,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Sant Kabirnagar",
+"lat": null,
+"lon": null,
+"probs": [
+0.1555,
+0.7243,
+0.1201
+],
+"category": "Medium Risk",
+"rate_last": 34.53,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Shahjahanpur",
+"lat": 27.9128583,
+"lon": 79.7476254,
+"probs": [
+0.0443,
+0.1338,
+0.8219
+],
+"category": "High Risk",
+"rate_last": 64.32,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Shrawasti",
+"lat": null,
+"lon": null,
+"probs": [
+0.2378,
+0.6933,
+0.069
+],
+"category": "Medium Risk",
+"rate_last": 31.22,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Sidharthnagar",
+"lat": null,
+"lon": null,
+"probs": [
+0.3817,
+0.5744,
+0.044
+],
+"category": "Medium Risk",
+"rate_last": 22.96,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Sitapur",
+"lat": 27.5026748,
+"lon": 80.8335139,
+"probs": [
+0.0205,
+0.0873,
+0.8922
+],
+"category": "High Risk",
+"rate_last": 57.98,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Sonbhadra",
+"lat": 24.4148159,
+"lon": 83.0637517,
+"probs": [
+0.3358,
+0.5941,
+0.0701
+],
+"category": "Medium Risk",
+"rate_last": 24.98,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Sultanpur",
+"lat": 26.2604732,
+"lon": 82.2380532,
+"probs": [
+0.2648,
+0.5537,
+0.1814
+],
+"category": "Medium Risk",
+"rate_last": 24.51,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Unnao",
+"lat": 26.5673264,
+"lon": 80.6198193,
+"probs": [
+0.0302,
+0.086,
+0.8838
+],
+"category": "High Risk",
+"rate_last": 57.83,
+"year_last": 2020
+},
+{
+"state": "UTTAR PRADESH",
+"district": "Varanasi",
+"lat": 25.3719338,
+"lon": 82.9414272,
+"probs": [
+0.1298,
+0.1313,
+0.7389
+],
+"category": "High Risk",
+"rate_last": 62.24,
+"year_last": 2020
+},
+{
+"state": "WEST BENGAL",
+"district": "Birbhum",
+"lat": 24.0621532,
+"lon": 87.6982823,
+"probs": [
+0.0438,
+0.8155,
+0.1407
+],
+"category": "Medium Risk",
+"rate_last": 33.77,
+"year_last": 2020
+},
+{
+"state": "WEST BENGAL",
+"district": "Dakshin Dinajpur",
+"lat": 25.385807,
+"lon": 88.5063362,
+"probs": [
+0.0613,
+0.4912,
+0.4475
+],
+"category": "Medium Risk",
+"rate_last": 50.35,
+"year_last": 2020
+},
+{
+"state": "WEST BENGAL",
+"district": "Kolkata",
+"lat": 22.5354262,
+"lon": 88.3633146,
+"probs": [
+0.0434,
+0.0519,
+0.9047
+],
+"category": "High Risk",
+"rate_last": 84.91,
+"year_last": 2020
+},
+{
+"state": "WEST BENGAL",
+"district": "Purulia",
+"lat": 23.2020967,
+"lon": 86.3228988,
+"probs": [
+0.0806,
+0.8794,
+0.04
+],
+"category": "Medium Risk",
+"rate_last": 25.92,
+"year_last": 2020
+}
+]
+}

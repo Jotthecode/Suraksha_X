@@ -1,17 +1,20 @@
-﻿# SurakshaX ML pipeline
+# SurakshaX ML pipeline
 
 This folder holds the training code for the two models the backend serves:
 
 | model | served by | artifact | training script |
 |---|---|---|---|
 | Voice-distress keyword CNN (paper Section IV-C) | `voice_engine.py` | `backend/models/voice_cnn.onnx` + `voice_cnn_labels.json` | `train_voice_cnn.py` |
-| Crime-risk Random Forest (India-wide, OSM features) | `crime_model.py` | `backend/crime_rf_model.joblib` | `train_crime_model.py` |
+| District crime-risk Random Forest (real NCRB data) | `server/app/services/risk.py` | `server/data/district_risk.json` (+ `backend/models/crime_ncrb_rf.joblib`) | `train_crime_ncrb.py` |
 
-Evaluation reports are in `reports/` (`voice_cnn_report.md`, `crime_rf_report.md` plus JSON metrics).
+Evaluation reports are in `reports/`: `voice_cnn_report.md`, `voice_detection_by_noise.json` (the paper's Table 3 method),
+`crime_ncrb_report.md` plus JSON metrics. `train_crime_model.py` / `crime_rf_report.md` are the old synthetic-label model, kept for reference only.
 
 ## Please read first: what these models are trained on
 
-* **The voice CNN is trained on synthetic speech.** Clips come from Microsoft neural text-to-speech
+* **The voice CNN's distress keywords are synthetic speech; its non-distress class is real speech.**
+  Real negatives come from Google Speech Commands v0.02 (CC BY 4.0, 4,200 clips, split by speaker), extracted with
+  `prepare_speech_commands.py`. `eval_detection.py` reports detection accuracy per noise band. Keyword clips come from Microsoft neural text-to-speech
   voices (through `edge-tts`) in English, Hindi, Marathi, Tamil, Bengali, Gujarati, Telugu, Kannada,
   Malayalam and Urdu. Augmentation then adds noise, babble, reverb, phone/AAC band-limiting and
   speed/pitch changes. Its reported accuracy is measured on held-out *synthetic* clips, including
@@ -19,11 +22,12 @@ Evaluation reports are in `reports/` (`voice_cnn_report.md`, `crime_rf_report.md
   accents and real phone microphones all differ from TTS. **Expect lower accuracy in the real world
   until you add real recordings** (see below). Never use this model as the only SOS trigger. Keep the
   manual SOS button.
-* **The crime model uses synthetic labels.** `crime_model.generate_training_data()` samples
-  location-independent features (time, street lighting, activity, police distance) and labels them
-  with a documented heuristic (`_ground_truth_risk`). The labels do **not** come from real police/FIR
-  records. At runtime the features are measured from OpenStreetMap anywhere in India. The metrics
-  show how well the Random Forest recovers the heuristic.
+* **The crime model uses real NCRB data.** District-wise crimes against women 2001–2020 plus Census 2011
+  (Patel, Mendeley Data, DOI 10.17632/whrdh8c5zb.1, CC BY 4.0; files and SHA-256 in `ncrb_data/SOURCE.md`).
+  It forecasts each district's next-year Low/Medium/High rate and is tested on 2019–2020, which it never saw.
+  Test accuracy 0.770, weighted F1 0.765, AUC 0.902; a "same as last year" baseline scores 0.772.
+  NCRB data is per district per year, so time of day, lighting and police distance are a documented rule
+  in `risk.py`, not learned.
 
 ## Setup (training machine)
 
@@ -103,15 +107,17 @@ backend/ml/data/voice_real/
   environments that are both quiet and noisy. Include shouted/panicked deliveries and the regional
   pronunciations you expect. Get consent from everyone you record.
 
-## 4. Crime model
+## 4. Crime model (real NCRB data)
 
 ```
-python backend/ml/train_crime_model.py
+python backend/ml/train_crime_ncrb.py            # add --skip-geocode to reuse ncrb_data/district_centroids.json
 ```
 
-This runs a stratified 80/20 evaluation (weighted F1, macro OvR AUC-ROC, per-class report, confusion
-matrix) and writes the reports. It then refits on all samples, with the same RF hyper-parameters as
-`crime_model.py`, and overwrites `backend/crime_rf_model.joblib`.
+Cleans and merges the NCRB police units into census districts, picks one of three RF variants on
+validation year 2015 (trained on 2002–2012), tests once on 2019–2020, and reports the persistence baseline.
+It then refits on all years and writes `server/data/district_risk.json` (per-district forecast for the
+next year with lat/lon, used by the server) and `backend/models/crime_ncrb_rf.joblib`. New districts are
+geocoded with Nominatim (1 request/s) and cached.
 
 ## Runtime API (`backend/voice_engine.py`)
 

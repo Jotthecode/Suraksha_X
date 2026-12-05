@@ -95,8 +95,8 @@
     "apply": "softmax"
   },
   "model_architecture": "4-Layer CNN (2x Conv2D + BatchNorm + ReLU + MaxPool, 2x FC, Softmax)",
-  "trained_at": "2026-10-11T19:44:37.603180+00:00",
-  "training_data": "synthetic multilingual TTS (edge-tts neural voices) + augmentation",
+  "trained_at": "2026-12-05T11:20:54.968327+00:00",
+  "training_data": "synthetic multilingual TTS (edge-tts neural voices) + augmentation + 479 real recordings",
   "heldout_voices": [
     "hi-IN-SwaraNeural",
     "en-GB-RyanNeural",

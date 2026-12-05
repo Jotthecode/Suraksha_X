@@ -66,4 +66,4 @@ CORS_ORIGINS = [o.strip() for o in os.environ.get("CORS_ORIGINS", "*").split(","
 # Falls back to the URL of the incoming request.
 PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "").rstrip("/")
 
-APP_VERSION = "3.0.0"
+APP_VERSION = "3.1.0"

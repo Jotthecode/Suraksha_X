@@ -5,7 +5,8 @@ import { Card } from './ui';
 import { getPermissionStatus, openAppSettings, openBatterySettings } from '../../modules/surakshax-native';
 import { colors, spacing, fontSize, touchTarget } from '../theme/colors';
 
-const P = PermissionsAndroid.PERMISSIONS;
+// PermissionsAndroid is undefined on web / iOS; the card only renders on Android anyway
+const P = PermissionsAndroid?.PERMISSIONS || {};
 
 const ROWS = [
   { key: 'sms', icon: 'sms', label: 'Send SMS automatically', permission: P.SEND_SMS, restricted: true },

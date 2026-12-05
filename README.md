@@ -36,7 +36,7 @@ flowchart TD
     end
 
     subgraph BackendTier["☁️ 2. Cloud Backend Tier (Flask & ML Engines)"]
-        RF["Module 1: Crime Hotspot Predictor (Random Forest, F1=0.92)"]
+        RF["Module 1: Crime Hotspot Predictor (Random Forest, NCRB data)"]
         Dijkstra["Module 1: Safe Route Engine (Modified Dijkstra, alpha=0.4)"]
         CNNVoice["Module 2: CNN Distress Keyword Recognizer (P > 0.85)"]
         TrackMgr["Module 3: Live GPS Session Manager & Web Beacon (/track/<id>)"]
@@ -93,9 +93,10 @@ All 7 core application screens specified in the paper are implemented:
 > The paper evaluated a Pune case study. This implementation works **anywhere in India**: location features come from OpenStreetMap at query time instead of hard-coded Pune coordinates. The paper's benchmark numbers (F1 0.92, 43.2% risk reduction, 92.8% voice accuracy, 38 ms) are **not** reproduced here. The measured numbers are in `backend/ml/reports/`.
 
 ### 1. Crime Risk Prediction (Random Forest)
-* **Features (location-independent):** `[time_of_day_bin (0-5), day_of_week (0-6), street_lighting, activity_density, police_distance_km]`
+* **Data:** real NCRB district-wise crimes against women 2001–2020 + Census 2011 (Mendeley Data, DOI 10.17632/whrdh8c5zb.1, CC BY 4.0). The Random Forest forecasts each district's Low/Medium/High rate for the next year from its past rates, trend and crime mix. On 2019–2020 (never seen in training): accuracy 0.770, weighted F1 0.765, macro AUC 0.902. A "same as last year" baseline scores 0.772.
+* **Per point:** the nearest district's forecast (479 districts), adjusted by a documented rule for time of day, street lighting, activity and police distance.
 * At prediction time, street lamps, shops/amenities and the nearest police station are taken from OpenStreetMap around the point (`backend/geo_service.py`). If the public Overpass API is busy, neutral defaults are used and the response says `data_source: defaults`.
-* **Training data is synthetic**, produced by a documented heuristic (`crime_model._ground_truth_risk`): night-time, darkness, isolation and distance from police raise risk. Held-out accuracy is 0.875 and macro AUC 0.97 against those synthetic labels. To make scores evidence-based, replace `generate_training_data()` with real geocoded incident data (e.g. NCRB / FIR records).
+* NCRB publishes yearly district totals, not geotagged incidents, so the model rates districts, not streets or hours.
 
 ### 2. Safe Route Recommendation
 $$w(\text{route}) = \alpha \cdot d_{norm} + (1 - \alpha) \cdot r$$
@@ -107,7 +108,7 @@ $$w(\text{route}) = \alpha \cdot d_{norm} + (1 - \alpha) \cdot r$$
 * **Features:** 40-dim MFCC, 25 ms Hamming window, 10 ms hop, 1 s windows (numpy, `backend/ml/features.py`).
 * **Architecture:** 2× [Conv2D + BatchNorm + ReLU + MaxPool] → 2× FC → softmax, served with ONNX Runtime (`backend/models/voice_cnn.onnx`).
 * **Keywords:** help, save me, emergency, bachao, madad karo, madat kara, vachva, kapaathu, sahajjo koro (+ background class).
-* **Trained on synthetic speech** (43 Microsoft neural TTS voices across 11 Indian languages/accents, heavily augmented with noise, reverb, phone-band and AAC). Real-world accuracy is lower than the synthetic test numbers, so treat the voice trigger as a secondary trigger, never a replacement for the SOS button. The app only fires on one very confident window (P ≥ 0.95) or two consecutive windows above the threshold, and the 10-second cancel countdown still applies. Adding real recordings is the most effective improvement: see `backend/ml/README.md`.
+* **Distress keywords are synthetic speech** (43 Microsoft neural TTS voices across 11 Indian languages/accents, heavily augmented with noise, reverb, phone-band and AAC); the non-distress class includes 4,200 real recordings from Google Speech Commands (CC BY 4.0). Detection accuracy by noise level (paper's method): 74.5% quiet, 70.8% street, 60.0% extreme; false triggers 2.4%. Real-world accuracy is lower than the synthetic test numbers, so treat the voice trigger as a secondary trigger, never a replacement for the SOS button. The app only fires on one very confident window (P ≥ 0.95) or two consecutive windows above the threshold, and the 10-second cancel countdown still applies. Adding real recordings is the most effective improvement: see `backend/ml/README.md`.
 
 ### 4. Police Station Locator (Haversine)
 * `backend/data/india_police_stations.json` contains **4,370 police stations across India** from OpenStreetMap (ODbL). Lookups are local and instant.

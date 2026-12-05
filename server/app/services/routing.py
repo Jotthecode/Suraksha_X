@@ -68,7 +68,7 @@ class SafeRoutePlanner:
         scored = []
         for r, pts in zip(routes, samples):
             lighting, density, police_km, _ = self.crime.location_features(pts, area=area, fetch=False)
-            risk, _ = self.crime.predict_batch(lighting, density, police_km)
+            risk, _ = self.crime.predict_batch(lighting, density, police_km, points=pts)
             scored.append({**r, "risk": risk, "points": pts})
         return scored, source
 

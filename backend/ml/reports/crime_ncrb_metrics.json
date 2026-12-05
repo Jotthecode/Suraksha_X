@@ -1,0 +1,121 @@
+{
+ "generated": "2026-12-05T11:12:01.629096+00:00",
+ "data": "NCRB district-wise crimes against women + Census 2011 (Mendeley DOI 10.17632/whrdh8c5zb.1, CC BY 4.0)",
+ "task": "forecast next reported year's risk class (rate per 100k women) from earlier years + census",
+ "class_cutoffs_rate_per_100k_women": [
+  20.86,
+  39.31
+ ],
+ "districts_matched": 496,
+ "ncrb_district_series": 896,
+ "train": {
+  "years": "2002-2015",
+  "n": 5871,
+  "class_counts": [
+   1957,
+   1957,
+   1957
+  ]
+ },
+ "test": {
+  "years": [
+   2019,
+   2020
+  ],
+  "n": 984,
+  "class_counts": [
+   206,
+   252,
+   526
+  ]
+ },
+ "model_selection": {
+  "validation_year": 2015,
+  "weighted_f1_by_variant": {
+   "rf_default": 0.704741876274016,
+   "rf_large": 0.7032264625554024,
+   "rf_history_only": 0.7112178971328719
+  },
+  "chosen": "rf_history_only"
+ },
+ "rf_params": {
+  "n_estimators": 100,
+  "max_depth": 12,
+  "min_samples_split": 4,
+  "random_state": 42,
+  "class_weight": "balanced"
+ },
+ "features": [
+  "rate_prev",
+  "rate_prev2",
+  "rate_hist_mean",
+  "rate_trend",
+  "years_since_prev",
+  "share_rape",
+  "share_kidnap",
+  "share_dowry",
+  "share_assault",
+  "share_cruelty"
+ ],
+ "accuracy": 0.7703252032520326,
+ "weighted_f1": 0.7645529183574707,
+ "macro_f1": 0.7192123701456055,
+ "macro_auc_ovr": 0.9020845882115701,
+ "per_class": {
+  "Low Risk": {
+   "precision": 0.8187919463087249,
+   "recall": 0.5922330097087378,
+   "f1-score": 0.6873239436619718,
+   "support": 206.0
+  },
+  "Medium Risk": {
+   "precision": 0.596,
+   "recall": 0.5912698412698413,
+   "f1-score": 0.5936254980079682,
+   "support": 252.0
+  },
+  "High Risk": {
+   "precision": 0.8324786324786325,
+   "recall": 0.9258555133079848,
+   "f1-score": 0.8766876687668766,
+   "support": 526.0
+  }
+ },
+ "confusion_matrix": [
+  [
+   122,
+   68,
+   16
+  ],
+  [
+   21,
+   149,
+   82
+  ],
+  [
+   6,
+   33,
+   487
+  ]
+ ],
+ "baseline_last_year_class": {
+  "accuracy": 0.7723577235772358,
+  "weighted_f1": 0.7696098988758427
+ },
+ "per_year": {
+  "2019": 0.7221095334685599,
+  "2020": 0.8187372708757638
+ },
+ "feature_importances": {
+  "rate_prev": 0.35155811670347065,
+  "rate_prev2": 0.21251368542776927,
+  "rate_hist_mean": 0.1845544903908094,
+  "rate_trend": 0.05112874909011648,
+  "share_cruelty": 0.038423469226910034,
+  "share_dowry": 0.03837810547765901,
+  "share_assault": 0.036843628516716506,
+  "share_rape": 0.036244017596817626,
+  "share_kidnap": 0.03618516654281569,
+  "years_since_prev": 0.014170571026915426
+ }
+}
