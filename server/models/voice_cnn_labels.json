@@ -101,5 +101,9 @@
     "hi-IN-SwaraNeural",
     "en-GB-RyanNeural",
     "ta-IN-ValluvarNeural"
-  ]
+  ],
+  "ensemble": [
+    "voice_cnn_old.onnx"
+  ],
+  "ensemble_note": "Probabilities are averaged with the pre-real-data model (synthetic speech only). Test set: 10-way accuracy 0.758, macro F1 0.771, false triggers 1.2% (backend/ml/eval_ensemble.py)."
 }

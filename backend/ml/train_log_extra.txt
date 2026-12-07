@@ -1,0 +1,79 @@
+device: cpu
+loaded cached MFCCs for 8039 clips
+loaded 4202 real recordings -> 8442 windows
+loaded 1569 extra training clips: {'help': 396, 'save_me': 396, 'bachao': 387, 'background': 390}
+split sizes: {'train': 5623, 'val': 935, 'test_seen': 929, 'test_heldout': 552} real train windows: 6736
+epoch   1  train_loss 2.0677 acc 0.4526  val_loss 1.8141 acc 0.3540  (43s)
+epoch   2  train_loss 1.7157 acc 0.4730  val_loss 1.6095 acc 0.4246  (82s)
+epoch   3  train_loss 1.5616 acc 0.4958  val_loss 1.3801 acc 0.4663  (123s)
+epoch   4  train_loss 1.4685 acc 0.5060  val_loss 1.2327 acc 0.4995  (163s)
+epoch   5  train_loss 1.3967 acc 0.5256  val_loss 1.2321 acc 0.4802  (202s)
+epoch   6  train_loss 1.3105 acc 0.5307  val_loss 1.2639 acc 0.5412  (243s)
+epoch   7  train_loss 1.2552 acc 0.5447  val_loss 1.1531 acc 0.5775  (284s)
+epoch   8  train_loss 1.2108 acc 0.5515  val_loss 1.0937 acc 0.5476  (325s)
+epoch   9  train_loss 1.1926 acc 0.5620  val_loss 1.0231 acc 0.5925  (366s)
+epoch  10  train_loss 1.1279 acc 0.5749  val_loss 1.0006 acc 0.5701  (406s)
+epoch  11  train_loss 1.0776 acc 0.5831  val_loss 1.1060 acc 0.5925  (446s)
+epoch  12  train_loss 1.0553 acc 0.5930  val_loss 1.0962 acc 0.5679  (490s)
+epoch  13  train_loss 1.0614 acc 0.5861  val_loss 0.9287 acc 0.6267  (539s)
+epoch  14  train_loss 1.0296 acc 0.5997  val_loss 1.0160 acc 0.6246  (587s)
+epoch  15  train_loss 0.9817 acc 0.6118  val_loss 0.8981 acc 0.6139  (648s)
+epoch  16  train_loss 0.9971 acc 0.6124  val_loss 0.8868 acc 0.6128  (705s)
+epoch  17  train_loss 0.9261 acc 0.6353  val_loss 0.8448 acc 0.6310  (751s)
+epoch  18  train_loss 0.9140 acc 0.6391  val_loss 0.9049 acc 0.6770  (797s)
+epoch  19  train_loss 0.8809 acc 0.6488  val_loss 0.8934 acc 0.6599  (843s)
+epoch  20  train_loss 0.8950 acc 0.6539  val_loss 0.8545 acc 0.6492  (894s)
+epoch  21  train_loss 0.8520 acc 0.6580  val_loss 0.8511 acc 0.6535  (939s)
+epoch  22  train_loss 0.8622 acc 0.6593  val_loss 0.8756 acc 0.6513  (985s)
+epoch  23  train_loss 0.8185 acc 0.6766  val_loss 0.8260 acc 0.6449  (1030s)
+epoch  24  train_loss 0.7926 acc 0.6794  val_loss 0.9333 acc 0.6652  (1078s)
+epoch  25  train_loss 0.7775 acc 0.6870  val_loss 0.8420 acc 0.6556  (1124s)
+epoch  26  train_loss 0.7741 acc 0.6921  val_loss 0.8331 acc 0.6652  (1172s)
+epoch  27  train_loss 0.7391 acc 0.6937  val_loss 0.9533 acc 0.6567  (1219s)
+epoch  28  train_loss 0.7478 acc 0.7015  val_loss 0.8668 acc 0.6684  (1265s)
+epoch  29  train_loss 0.7315 acc 0.7008  val_loss 0.8606 acc 0.6535  (1312s)
+epoch  30  train_loss 0.7150 acc 0.7053  val_loss 0.8995 acc 0.6717  (1358s)
+epoch  31  train_loss 0.7069 acc 0.7096  val_loss 0.8028 acc 0.6824  (1404s)
+epoch  32  train_loss 0.6881 acc 0.7108  val_loss 0.9276 acc 0.6727  (1456s)
+epoch  33  train_loss 0.6869 acc 0.7193  val_loss 0.8403 acc 0.6802  (1526s)
+epoch  34  train_loss 0.6777 acc 0.7201  val_loss 0.8176 acc 0.6727  (1577s)
+epoch  35  train_loss 0.6627 acc 0.7221  val_loss 0.8446 acc 0.6759  (1623s)
+epoch  36  train_loss 0.6511 acc 0.7315  val_loss 0.9664 acc 0.6738  (1670s)
+epoch  37  train_loss 0.6664 acc 0.7234  val_loss 0.8519 acc 0.6802  (1716s)
+epoch  38  train_loss 0.6302 acc 0.7394  val_loss 0.8324 acc 0.6791  (1761s)
+epoch  39  train_loss 0.6494 acc 0.7349  val_loss 0.8666 acc 0.6578  (1804s)
+early stopping
+C:\Users\jotaj\Downloads\SurakshaX-master\SurakshaX-master\backend\ml\train_voice_cnn.py:406: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, dummy, onnx_path, input_names=["mfcc"], output_names=["logits"],
+ONNX vs torch max |diff| = 6.68e-06
+{
+ "val": [
+  0.6823529411764706,
+  0.5660749506903353
+ ],
+ "test_seen": [
+  0.6480086114101185,
+  0.5588822355289421
+ ],
+ "test_heldout": [
+  0.717391304347826,
+  0.6388888888888888
+ ],
+ "test_all": [
+  0.673869007427414,
+  0.5903030303030303
+ ],
+ "test_real": [
+  0.9419695193434936,
+  0.0
+ ]
+}
+latency: {
+ "onnx_single_window_ms": 0.8819359999809724,
+ "mfcc_single_window_ms": 1.25568999996176,
+ "end_to_end_single_window_ms": 2.137625999942732,
+ "end_to_end_3s_clip_ms": 16.241787999751978,
+ "threads": 1,
+ "runtime": "onnxruntime 1.26.0 CPUExecutionProvider",
+ "torch_cpu_single_window_ms": 1.6212675000133459
+}

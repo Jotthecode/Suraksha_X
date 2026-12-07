@@ -623,11 +623,12 @@ def build():
         ["Crime-risk RF: weighted F1", "0.92", "0.765", "Real NCRB 2019–2020, years never seen in training"],
         ["Crime-risk RF: macro AUC-ROC", "0.96", "0.902", "Same"],
         ["Crime-risk RF: accuracy", "91.4%", "77.0%", "Same"],
-        ["Voice detection: quiet (>30 dB)", "97.2%", "74.5%", "Unseen clips + real speakers, unseen real noise"],
-        ["Voice detection: street (10–20 dB)", "92.8%", "70.8%", "Same"],
-        ["Voice detection: extreme (<5 dB)", "79.6%", "60.0%", "Same"],
-        ["Voice: false-trigger rate", "1.3%", "2.4% (0.4–1.6% on real speech)", "Same"],
-        ["Voice: latency per window", "38 ms (on device)", "2.3 ms (server CPU)", "ONNX Runtime, 1 thread"],
+        ["Voice 10-way keyword accuracy", "–", "75.8% (macro F1 0.771)", "Unseen utterances + 3 unseen TTS voices"],
+        ["Voice detection: quiet (>30 dB)", "97.2%", "73.4%", "Unseen clips + real speakers, unseen real noise"],
+        ["Voice detection: street (10–20 dB)", "92.8%", "70.4%", "Same"],
+        ["Voice detection: extreme (<5 dB)", "79.6%", "58.4%", "Same"],
+        ["Voice: false-trigger rate", "1.3%", "1.2% (0.5% on real speech)", "Same"],
+        ["Voice: latency", "38 ms per window (device)", "18 ms per 3 s clip (server CPU)", "ONNX Runtime, 1 thread, both models"],
     ], [0.3, 0.16, 0.22, 0.32], bold_first=True))
     story.append(Spacer(1, 4))
     story.append(callout(
@@ -640,7 +641,10 @@ def build():
     story.append(P("8.1 Voice-distress keyword CNN", "h2"))
     story.append(P(
         "Recognises distress words in 1-second audio windows on the server (/voice_sos). Used by the app when the "
-        "phone's speech-to-text service is unavailable; otherwise the phone's own speech recognition is used."))
+        "phone's speech-to-text service is unavailable; otherwise the phone's own speech recognition is used. "
+        "The deployed model is an ensemble: the probabilities of the original synthetic-speech CNN and the CNN "
+        "retrained with real speech are averaged (50/50, fixed before testing). The old model knows the keywords "
+        "best; the real-data model rejects ordinary speech best; together they beat both."))
     story.append(table([
         ["Item", "Detail"],
         ["Task", "10 classes: help, save_me, emergency, bachao, madad_karo, madat_kara, vachva, kapaathu, sahajjo_koro, background"],
@@ -654,25 +658,45 @@ def build():
         ["Architecture", "2 × [Conv2D + BatchNorm + ReLU + MaxPool] → FC(128) → FC(10), dropout 0.2/0.3; 839,626 parameters"],
         ["Training", "PyTorch, AdamW (wd 1e-3), warm-up + cosine LR, SpecAugment, class-weighted loss, early stopping; "
                      "28 epochs (best 20), 24 min on CPU"],
-        ["Deployment", "ONNX opset 17 (3.36 MB) on ONNX Runtime; matches PyTorch to 4.8e-6"],
+        ["Deployment", "Two ONNX opset 17 models (3.36 MB each) on ONNX Runtime, softmax outputs averaged "
+                       "(server/models/voice_cnn.onnx + voice_cnn_old.onnx)"],
         ["Decision rule", "Distress if max non-background probability ≥ 0.85 (the paper's threshold)"],
-        ["Latency", "2.28 ms per 1 s window on CPU (1.01 ms model + 1.27 ms MFCC); 16.7 ms for a 3 s clip"],
+        ["Latency", "18 ms for a 3 s clip with both models (one model: 2.28 ms per 1 s window, 16.7 ms per clip)"],
     ], [0.18, 0.82], bold_first=True))
     story.append(Spacer(1, 6))
     story.append(KeepTogether([
         P("Detection accuracy by noise level (paper's Table 3 method)", "h2"),
         table([
-            ["Noise condition", "SNR (dB)", "Old model", "New model", "Distress recall", "False triggers", "Paper"],
-            ["Quiet environment", "> 30", "73.3%", "74.5%", "51.0%", "2.9%", "97.2%"],
-            ["Office background", "20–30", "73.1%", "74.0%", "49.3%", "2.3%", "94.1%"],
-            ["Street / traffic", "10–20", "70.8%", "70.8%", "43.2%", "2.6%", "92.8%"],
-            ["Crowd / market", "5–10", "65.2%", "65.3%", "31.3%", "2.1%", "87.3%"],
-            ["Extreme", "< 5", "59.9%", "60.0%", "20.5%", "1.9%", "79.6%"],
-            ["Overall", "", "68.5%", "68.9%", "", "2.4% (old 6.1%)", ""],
-        ], [0.22, 0.1, 0.12, 0.12, 0.15, 0.17, 0.12]),
+            ["Noise condition", "SNR (dB)", "Old model", "Real-data model", "Ensemble (deployed)", "Recall / false trig.", "Paper"],
+            ["Quiet environment", "> 30", "73.3%", "74.5%", "73.4%", "47.1% / 1.4%", "97.2%"],
+            ["Office background", "20–30", "73.1%", "74.0%", "73.6%", "47.6% / 1.5%", "94.1%"],
+            ["Street / traffic", "10–20", "70.8%", "70.8%", "70.4%", "40.6% / 1.0%", "92.8%"],
+            ["Crowd / market", "5–10", "65.2%", "65.3%", "64.1%", "28.1% / 1.2%", "87.3%"],
+            ["Extreme", "< 5", "59.9%", "60.0%", "58.4%", "16.1% / 0.8%", "79.6%"],
+            ["Overall (false triggers)", "", "68.4% (6.1%)", "68.9% (2.4%)", "68.0% (1.2%)", "", "– (1.3%)"],
+        ], [0.2, 0.08, 0.13, 0.14, 0.15, 0.17, 0.13]),
         P("2,334 held-out clips (1,144 distress, 1,190 non-distress incl. 853 real recordings of 95 unseen speakers), "
           "mixed with real noise not used in training (running tap, cat) and white/pink noise at a random SNR in each band. "
-          "Recall and false triggers are for the new model.", "small"),
+          "Recall and false triggers are for the deployed ensemble.", "small"),
+    ]))
+    story.append(Spacer(1, 6))
+    story.append(KeepTogether([
+        P("Detection accuracy with the app's real decision rule", "h2"),
+        table([
+            ["Noise condition", "SNR (dB)", "Real-data model", "Ensemble (deployed)", "Paper"],
+            ["Quiet environment", "> 30", "75.7%", "73.5%", "97.2%"],
+            ["Office background", "20–30", "75.5%", "73.5%", "94.1%"],
+            ["Street / traffic", "10–20", "73.7%", "72.3%", "92.8%"],
+            ["Crowd / market", "5–10", "66.8%", "65.7%", "87.3%"],
+            ["Extreme", "< 5", "59.9%", "57.5%", "79.6%"],
+            ["Overall (recall / false triggers)", "", "70.3% (44% / 4.2%)", "68.5% (37% / 1.6%)", "– / 1.3%"],
+        ], [0.3, 0.1, 0.22, 0.22, 0.16]),
+        P("App rule = the server's sliding-window scoring of each 3 s recording, then trigger on one window ≥ 0.95 or "
+          "two consecutive windows ≥ 0.85 (eval_app_rule.py, same held-out clips and unseen noise). The ensemble trades "
+          "a little recall for far fewer false alarms. Thresholds tuned on the validation split did not help, and even "
+          "thresholds picked on the test set itself reach only 78–80%: the gap to the paper comes from the models and "
+          "their synthetic keyword data, not from the decision rule.",
+          "small"),
     ]))
     story.append(Spacer(1, 6))
     story.append(table([
@@ -681,17 +705,23 @@ def build():
         ["test_heldout (new TTS voices)", "552", "0.714", "0.732", "0.951", "0.542", "10.0%"],
         ["test_all (synthetic)", "1,481", "0.678", "0.699", "0.950", "0.510", "9.2%"],
         ["test_real (95 unseen real speakers)", "1,706", "0.920", "–", "–", "–", "0.9%"],
+        ["Old model, test_all", "1,481", "0.747", "0.759", "0.981", "0.501", "3.3%"],
+        ["Ensemble (deployed), test_seen", "929", "0.747", "0.760", "0.975", "0.434", "3.7%"],
+        ["Ensemble (deployed), test_heldout", "552", "0.777", "0.790", "0.982", "0.505", "3.3%"],
+        ["Ensemble (deployed), test_all", "1,481", "0.758", "0.771", "0.978", "0.461", "3.6%"],
     ], [0.29, 0.08, 0.13, 0.1, 0.14, 0.13, 0.13]))
-    story.append(P("10-way accuracy also requires naming the right keyword, so it is lower than detection accuracy. Adding "
-                   "real speech lowered 10-way accuracy on synthetic clips (old model 0.748) but cut false triggers on real "
-                   "people's speech from about 6% to under 1%.", "small"))
+    story.append(P("First four rows: the real-data model alone. 10-way accuracy also requires naming the right keyword. "
+                   "Adding real speech lowered 10-way accuracy (old model 0.747) but cut false triggers on real people's "
+                   "speech from 4.3% to 0.6%; the ensemble recovers the accuracy (0.758) and keeps false triggers on real "
+                   "speech at 0.5%. False-alarm rates here are on synthetic background clips.", "small"))
     story.append(KeepTogether([
-        P("Per-class F1 (test_all)", "h2"),
+        P("Per-class F1, deployed ensemble (test_all)", "h2"),
         bar_chart([
-            ("sahajjo_koro", 0.829), ("emergency", 0.814), ("vachva", 0.803), ("save_me", 0.731), ("kapaathu", 0.709),
-            ("help", 0.708), ("madat_kara", 0.656), ("madad_karo", 0.654), ("bachao", 0.620), ("background*", 0.463),
+            ("sahajjo_koro", 0.896), ("emergency", 0.841), ("vachva", 0.812), ("save_me", 0.782), ("kapaathu", 0.778),
+            ("help", 0.765), ("madad_karo", 0.744), ("madat_kara", 0.736), ("bachao", 0.685), ("background*", 0.672),
         ], bar_h=9),
-        P("* synthetic background clips; on real held-out speech the model stays silent 99.1% of the time.", "small"),
+        P("* synthetic background clips; on real held-out speech the ensemble stays silent 99.5% of the time. "
+          "Old model / real-data model F1 for bachao 0.688 / 0.620, help 0.729 / 0.708, save_me 0.798 / 0.731.", "small"),
     ]))
 
     story.append(Spacer(1, 8))

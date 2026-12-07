@@ -118,6 +118,22 @@ def load_synthetic():
     return rows, X, y
 
 
+def load_extra():
+    """Extra TRAINING-ONLY clips from generate_extra_keywords.py (data/voice_extra). They never enter the
+    validation/test split, which is still built from metadata.csv alone, so results stay comparable."""
+    extra_dir = os.path.join(HERE, "data", "voice_extra")
+    meta_path = os.path.join(extra_dir, "metadata_extra.csv")
+    if not os.path.exists(meta_path):
+        sys.exit("metadata_extra.csv missing - run generate_extra_keywords.py first")
+    rows = [r for r in csv.DictReader(open(meta_path, encoding="utf-8")) if r["voice"] not in HELDOUT_VOICES]
+    X = np.zeros((len(rows), 1, N_MFCC, N_FRAMES), dtype=np.float32)
+    for i, r in enumerate(rows):
+        X[i, 0] = mfcc(_decode_wav_stdlib(os.path.join(extra_dir, r["path"])))
+    y = np.array([CLASSES.index(r["cls"]) for r in rows])
+    print(f"loaded {len(rows)} extra training clips:", {c: int((y == CLASSES.index(c)).sum()) for c in CLASSES if (y == CLASSES.index(c)).any()})
+    return X, y
+
+
 def speaker_group(path):
     """Split unit for real clips. Google Speech Commands files are named
     sc_<word>_<speakerhash>_nohash_<n>.wav: group by speaker so no voice is in both train and test."""
@@ -242,6 +258,7 @@ def main():
     ap.add_argument("--real-aug", type=int, default=8)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--bg-cost", type=float, default=2.0, help="extra weight on background class")
+    ap.add_argument("--extra", action="store_true", help="add training-only clips from data/voice_extra")
     ap.add_argument("--max-minutes", type=float, default=20.0, help="wall-clock training budget")
     args = ap.parse_args()
 
@@ -290,6 +307,10 @@ def main():
     X_train = np.concatenate([X[tr], Xr[real_train_mask]])
     y_train = np.concatenate([y[tr], yr[real_train_mask]])
     w_train = np.concatenate([np.ones(tr.sum()), np.full(real_train_mask.sum(), args.real_weight)]).astype(np.float32)
+    if args.extra:
+        Xe, ye = load_extra()
+        X_train, y_train = np.concatenate([X_train, Xe]), np.concatenate([y_train, ye])
+        w_train = np.concatenate([w_train, np.ones(len(ye), np.float32)])
     X_val, y_val = X[split == "val"], y[split == "val"]
     print("split sizes:", {s: int((split == s).sum()) for s in ["train", "val", "test_seen", "test_heldout"]},
           "real train windows:", int(real_train_mask.sum()))
@@ -437,6 +458,7 @@ def main():
             "real_recordings": len(set(gr)), "real_train_windows": int(real_train_mask.sum()),
             "real_test_windows": int((~real_train_mask).sum()),
             "real_sample_weight": args.real_weight,
+            "extra_training_clips": int(len(ye)) if args.extra else 0,
         },
         "model": {"architecture": ARCH, "parameters": int(n_params), "onnx_bytes": int(onnx_size),
                   "onnx_opset": 17, "onnx_torch_max_abs_diff": max_diff},

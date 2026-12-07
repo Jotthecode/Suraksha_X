@@ -1,0 +1,13 @@
+1584 TTS requests across 66 voices
+  edge-tts 250/1584  ok=0 cached=780 failed=0  0s
+  edge-tts 500/1584  ok=0 cached=780 failed=0  0s
+  edge-tts 750/1584  ok=0 cached=780 failed=0  0s
+  edge-tts 1000/1584  ok=217 cached=780 failed=3  115s
+  edge-tts 1250/1584  ok=460 cached=780 failed=10  232s
+  edge-tts 1500/1584  ok=708 cached=780 failed=12  404s
+  edge-tts 1584/1584  ok=789 cached=780 failed=15  461s
+edge-tts stats: {'ok': 789, 'cached': 780, 'failed': 15, 'last_error': 'NoAudioReceived("The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can\'t pronounce) or may be unavailable. See https:'}
+decoded 1569 clips
+babble pool: 798 clips
+augmented 1569 clips in 25s
+clips per class: {'help': 396, 'save_me': 396, 'bachao': 387, 'background': 390}

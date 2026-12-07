@@ -7,6 +7,12 @@ This folder holds the training code for the two models the backend serves:
 | Voice-distress keyword CNN (paper Section IV-C) | `voice_engine.py` | `backend/models/voice_cnn.onnx` + `voice_cnn_labels.json` | `train_voice_cnn.py` |
 | District crime-risk Random Forest (real NCRB data) | `server/app/services/risk.py` | `server/data/district_risk.json` (+ `backend/models/crime_ncrb_rf.joblib`) | `train_crime_ncrb.py` |
 
+**Deployed voice model = ensemble:** the server averages `voice_cnn.onnx` (real-data model) with `voice_cnn_old.onnx`
+(the original synthetic-only model), listed under `ensemble` in `voice_cnn_labels.json`. `eval_ensemble.py` compares all three
+on the same test data (`reports/voice_ensemble_comparison.json`); `try_voice.py` lets you compare them on your own voice.
+`generate_extra_keywords.py` + `train_voice_cnn.py --extra` add training-only clips (tried for bachao/help/save me; it did not
+beat the ensemble, so it is not deployed).
+
 Evaluation reports are in `reports/`: `voice_cnn_report.md`, `voice_detection_by_noise.json` (the paper's Table 3 method),
 `crime_ncrb_report.md` plus JSON metrics. `train_crime_model.py` / `crime_rf_report.md` are the old synthetic-label model, kept for reference only.
 

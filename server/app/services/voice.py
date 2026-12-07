@@ -176,6 +176,13 @@ def _estimate_snr_and_level(audio: np.ndarray):
     return snr, level
 
 
+def _softmax(logits):
+    z = np.asarray(logits, dtype=np.float64)
+    z = z - z.max(axis=1, keepdims=True)
+    e = np.exp(z)
+    return e / e.sum(axis=1, keepdims=True)
+
+
 class CNNVoiceSOSClassifier:
     def __init__(self, model_path: str = MODEL_PATH, labels_path: str = LABELS_PATH):
         self.threshold = 0.85  # Decision threshold specified in Section IV-C
@@ -184,6 +191,8 @@ class CNNVoiceSOSClassifier:
         self.model_path = model_path
         self.labels_path = labels_path
         self._session = None
+        self._extra_sessions = []  # other models whose probabilities are averaged with the main one
+        self.ensemble_files = []
         self._load_error = None
         self._lock = threading.Lock()
         self.classes = list(_DEFAULT_DISPLAY.keys())
@@ -214,7 +223,15 @@ class CNNVoiceSOSClassifier:
                 so = ort.SessionOptions()
                 so.intra_op_num_threads = 1
                 so.inter_op_num_threads = 1
+                # Optional ensemble: "ensemble": ["voice_cnn_old.onnx"] in the labels file lists extra models
+                # (same classes, same features) in the same folder; their softmax outputs are averaged.
+                extra = []
+                for name in (labels.get("ensemble", []) if os.path.exists(self.labels_path) else []):
+                    path = os.path.join(os.path.dirname(self.model_path), name)
+                    extra.append(ort.InferenceSession(path, so, providers=["CPUExecutionProvider"]))
                 self._session = ort.InferenceSession(self.model_path, so, providers=["CPUExecutionProvider"])
+                self._extra_sessions = extra
+                self.ensemble_files = [os.path.basename(self.model_path)] + list(labels.get("ensemble", [])) if extra else []
                 return True
             except Exception as e:  # missing model / onnxruntime import failure
                 self._load_error = f"{type(e).__name__}: {e}"
@@ -322,10 +339,8 @@ class CNNVoiceSOSClassifier:
 
         windows, starts = segment_windows(audio, self.hop_seconds)
         feats = mfcc_batch(windows)
-        logits = self._session.run(["logits"], {"mfcc": feats})[0].astype(np.float64)
-        logits -= logits.max(axis=1, keepdims=True)
-        probs = np.exp(logits)
-        probs /= probs.sum(axis=1, keepdims=True)
+        probs = np.mean([_softmax(s.run(["logits"], {"mfcc": feats})[0])
+                         for s in [self._session] + self._extra_sessions], axis=0)
 
         bg = self.classes.index(self.background_class)
         kw_probs = probs.copy()
@@ -403,7 +418,8 @@ class CNNVoiceSOSClassifier:
     def model_info(self) -> dict:
         ok = self._ensure_session()
         return {"available": ok, "error": self._load_error, "model_path": self.model_path,
-                "classes": self.classes, "threshold": self.threshold, "feature_params": FEATURE_PARAMS}
+                "classes": self.classes, "threshold": self.threshold, "feature_params": FEATURE_PARAMS,
+                "ensemble": self.ensemble_files}
 
 
 # Singleton instance

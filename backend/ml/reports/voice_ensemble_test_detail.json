@@ -1,0 +1,38 @@
+{
+ "per_class_f1": {
+  "help": 0.765,
+  "save_me": 0.782,
+  "emergency": 0.841,
+  "bachao": 0.685,
+  "madad_karo": 0.744,
+  "madat_kara": 0.736,
+  "vachva": 0.812,
+  "kapaathu": 0.778,
+  "sahajjo_koro": 0.896,
+  "background": 0.672
+ },
+ "test_seen": {
+  "n": 929,
+  "acc": 0.747,
+  "macro_f1": 0.76,
+  "precision": 0.975,
+  "recall": 0.434,
+  "false_alarm": 0.037
+ },
+ "test_heldout": {
+  "n": 552,
+  "acc": 0.777,
+  "macro_f1": 0.79,
+  "precision": 0.982,
+  "recall": 0.505,
+  "false_alarm": 0.033
+ },
+ "test_all": {
+  "n": 1481,
+  "acc": 0.758,
+  "macro_f1": 0.771,
+  "precision": 0.978,
+  "recall": 0.461,
+  "false_alarm": 0.036
+ }
+}

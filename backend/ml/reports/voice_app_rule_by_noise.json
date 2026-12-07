@@ -1,0 +1,144 @@
+{
+ "protocol": [
+  "eval_detection.py scores single 1 s clips at a fixed 0.85 threshold. The app instead:\n  * records 3 s windows; the server (/voice_sos) slides 1 s windows over each and keeps the best\n    distress probability (server/app/services/voice.py, run here unchanged), and\n  * triggers on ONE window >= CONFIDENT, or on TWO CONSECUTIVE windows >= THRESHOLD\n    (mobile/src/hooks/useVoiceGuard.js) - people in distress repeat the word.",
+  "Protocol (no test data is used for any choice):\n  1. Tune THRESHOLD and CONFIDENT on the VALIDATION split (synthetic val utterances, the same fixed-seed\n     split as train_voice_cnn.py) mixed with the two noise recordings used in training. Objective: highest\n     mean detection accuracy with a validation false-trigger rate <= 1.3% (the paper's figure).\n  2. Report once on the TEST split: unseen utterances + unseen TTS voices + 95 real speakers never used in\n     training, mixed with noise recordings never used in training."
+ ],
+ "n_val_clips": 935,
+ "n_test_clips": 2334,
+ "n_test_distress": 1144,
+ "real_test_speakers": 95,
+ "tuned_threshold": 0.85,
+ "tuned_confident": 1.0,
+ "val_accuracy": 0.40106951871657753,
+ "val_false_trigger": 0.012444444444444444,
+ "bands": [
+  {
+   "condition": "Quiet environment",
+   "snr_db": "> 30",
+   "single_window_085": {
+    "acc": 0.7279348757497858,
+    "recall": 0.4624125874125874,
+    "fp": 0.01680672268907563
+   },
+   "app_rule_current": {
+    "acc": 0.7347900599828621,
+    "recall": 0.46678321678321677,
+    "fp": 0.007563025210084034
+   },
+   "app_rule_tuned": {
+    "acc": 0.6491002570694088,
+    "recall": 0.2840909090909091,
+    "fp": 0.0
+   },
+   "app_rule_tuned_fp_real_speech": 0.0
+  },
+  {
+   "condition": "Office background",
+   "snr_db": "20-30",
+   "single_window_085": {
+    "acc": 0.7236503856041131,
+    "recall": 0.4798951048951049,
+    "fp": 0.04201680672268908
+   },
+   "app_rule_current": {
+    "acc": 0.7352185089974294,
+    "recall": 0.47202797202797203,
+    "fp": 0.011764705882352941
+   },
+   "app_rule_tuned": {
+    "acc": 0.6546700942587832,
+    "recall": 0.29895104895104896,
+    "fp": 0.0033613445378151263
+   },
+   "app_rule_tuned_fp_real_speech": 0.0023446658851113715
+  },
+  {
+   "condition": "Street / traffic noise",
+   "snr_db": "10-20",
+   "single_window_085": {
+    "acc": 0.7133676092544987,
+    "recall": 0.4624125874125874,
+    "fp": 0.0453781512605042
+   },
+   "app_rule_current": {
+    "acc": 0.7227934875749786,
+    "recall": 0.4554195804195804,
+    "fp": 0.020168067226890758
+   },
+   "app_rule_tuned": {
+    "acc": 0.6405312767780634,
+    "recall": 0.2692307692307692,
+    "fp": 0.0025210084033613447
+   },
+   "app_rule_tuned_fp_real_speech": 0.0011723329425556857
+  },
+  {
+   "condition": "Crowd / market noise",
+   "snr_db": "5-10",
+   "single_window_085": {
+    "acc": 0.6555269922879178,
+    "recall": 0.3548951048951049,
+    "fp": 0.05546218487394958
+   },
+   "app_rule_current": {
+    "acc": 0.6572407883461868,
+    "recall": 0.32255244755244755,
+    "fp": 0.02100840336134454
+   },
+   "app_rule_tuned": {
+    "acc": 0.5934018851756641,
+    "recall": 0.17482517482517482,
+    "fp": 0.004201680672268907
+   },
+   "app_rule_tuned_fp_real_speech": 0.0023446658851113715
+  },
+  {
+   "condition": "Extreme noise",
+   "snr_db": "< 5",
+   "single_window_085": {
+    "acc": 0.5994001713796058,
+    "recall": 0.22202797202797203,
+    "fp": 0.037815126050420166
+   },
+   "app_rule_current": {
+    "acc": 0.5754070265638389,
+    "recall": 0.15297202797202797,
+    "fp": 0.018487394957983194
+   },
+   "app_rule_tuned": {
+    "acc": 0.5415595544130248,
+    "recall": 0.0673076923076923,
+    "fp": 0.0025210084033613447
+   },
+   "app_rule_tuned_fp_real_speech": 0.0035169988276670576
+  }
+ ],
+ "overall": {
+  "single_window_085": {
+   "accuracy": 0.6839760068551841,
+   "recall": 0.39632867132867133,
+   "false_trigger": 0.03949579831932773
+  },
+  "app_rule_current": {
+   "accuracy": 0.6850899742930592,
+   "recall": 0.3739510489510489,
+   "false_trigger": 0.01579831932773109
+  },
+  "app_rule_tuned": {
+   "accuracy": 0.6158526135389888,
+   "recall": 0.21888111888111889,
+   "false_trigger": 0.0025210084033613443
+  }
+ },
+ "test_oracle_upper_bound": {
+  "app_rule": {
+   "accuracy": 0.7958868894601542,
+   "threshold": 0.525,
+   "confident": 0.845
+  },
+  "single_window": {
+   "accuracy": 0.7511568123393315,
+   "threshold": 0.59
+  }
+ }
+}
